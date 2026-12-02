@@ -184,5 +184,12 @@ twq('config','rj8gh');
     })();
   </script>
 <script async src="https://api.joinvinci.ai/v1/loader.js" data-agent-id="d09d66ac-4a65-448b-ab27-0d4b3b936edc" data-agent-key="vinci_pk_BVvlPD_Pwd2Z94adykGbU8q00wsLdqS4VWNtMSFXTHE"></script>
+<!-- X Pilot Pack Lead event: fires when a visitor clicks the quote contact link -->
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a[href^="mailto:quote@quellcontent.com"]');
+  if (a && window.twq) { twq('event', 'tw-rj8gh-rlgng', {}); }
+});
+</script>
 </body>
 </html>
