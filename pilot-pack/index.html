@@ -4,17 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Pilot Pack — Quell Content</title>
-  <meta name="description" content="The Pilot Pack: three finished product ads — three distinct concepts, not variations — ready to run, with paid-ad usage rights included and one revision round per ad, delivered in five business days. $950 flat.">
+  <meta name="description" content="The Pilot Pack: three finished short-form UGC-style video ads on three distinct concepts — not variations or cuts — with paid-ad usage rights (no time limit) and one revision round per ad (execution tweaks to the same concept only). Delivered within five business days once both your product (or clear photos and a product link) and completed intake answers are in hand. $950 flat.">
   <link rel="canonical" href="https://quellcontent.com/pilot-pack/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Quell Content">
   <meta property="og:url" content="https://quellcontent.com/pilot-pack/">
   <meta property="og:title" content="The Pilot Pack — Quell Content">
-  <meta property="og:description" content="The Pilot Pack: three finished product ads — three distinct concepts, not variations — ready to run, with paid-ad usage rights included and one revision round per ad, delivered in five business days. $950 flat.">
+  <meta property="og:description" content="The Pilot Pack: three finished short-form UGC-style video ads on three distinct concepts — not variations or cuts — with paid-ad usage rights (no time limit) and one revision round per ad (execution tweaks to the same concept only). Delivered within five business days once both your product (or clear photos and a product link) and completed intake answers are in hand. $950 flat.">
   <meta property="og:image" content="https://quellcontent.com/pilot-pack/assets/img-0.jpg">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="The Pilot Pack — Quell Content">
-  <meta name="twitter:description" content="The Pilot Pack: three finished product ads — three distinct concepts, not variations — ready to run, with paid-ad usage rights included and one revision round per ad, delivered in five business days. $950 flat.">
+  <meta name="twitter:description" content="The Pilot Pack: three finished short-form UGC-style video ads on three distinct concepts — not variations or cuts — with paid-ad usage rights (no time limit) and one revision round per ad (execution tweaks to the same concept only). Delivered within five business days once both your product (or clear photos and a product link) and completed intake answers are in hand. $950 flat.">
   <script>!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');twq('config','rj8gh');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,7 +30,9 @@
       --ink-dark: #0d0d0d;
       --ink-white: #ffffff;
       --ink-yellow-btn: #111111;
-      --ink-muted: #888888;
+      --ink-muted: #b8b8b8;
+      --ink-muted-light: #595959;
+      --ink-soft-white: #ececec;
 
       --rule-light: #eeeeee;
       --rule-ad: #333333;
@@ -105,7 +107,7 @@
       background-color: var(--accent);
       color: var(--ink-yellow-btn);
       font-weight: 600;
-      font-size: 13px;
+      font-size: 14px;
       line-height: 1;
       height: 46px;
       padding: 0 20px;
@@ -119,18 +121,18 @@
     }
 
     .btn-yellow--sm {
-      height: 36px;
-      padding: 0 14px;
+      height: 40px;
+      padding: 0 16px;
       border-radius: 8px;
-      font-size: 12px;
+      font-size: 14px;
     }
 
     .btn-yellow--full {
       width: 100%;
-      height: 36px;
-      padding: 0 14px;
+      height: 40px;
+      padding: 0 16px;
       border-radius: 8px;
-      font-size: 12px;
+      font-size: 14px;
     }
 
     /* Navigation */
@@ -389,7 +391,7 @@
 
     .price-card__per {
       margin-top: 20px;
-      font-size: 12px;
+      font-size: 14px;
       line-height: 1.4;
       font-weight: 400;
       color: var(--ink-muted);
@@ -411,11 +413,23 @@
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 12px;
-      font-size: 12px;
-      line-height: 1.4;
+      gap: 14px;
+      font-size: 17px;
+      line-height: 1.45;
       font-weight: 400;
-      color: var(--ink-muted);
+      color: var(--ink-soft-white);
+    }
+
+    .price-card__checklist li {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .price-card__check {
+      color: var(--accent);
+      font-weight: 700;
+      flex-shrink: 0;
     }
 
     /* 02 / How it works */
@@ -444,55 +458,100 @@
     }
 
     .intake__label {
-      font-size: 12px;
+      font-size: 14px;
       font-weight: 700;
+      letter-spacing: 0.4px;
       color: var(--ink-white);
-      margin-bottom: 18px;
+      margin-bottom: 10px;
     }
 
     .intake__list {
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
+      list-style: none;
     }
 
-    .intake__field {
+    .intake__item {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      border-radius: 16px;
-      padding: 18px 20px;
-      font-size: 12px;
-      color: var(--ink-muted);
-      background: transparent;
-      width: 100%;
-      text-align: left;
+      align-items: baseline;
+      gap: 16px;
+      padding: 15px 2px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 16px;
+      line-height: 1.4;
+      color: var(--ink-soft-white);
     }
 
-    .intake__field svg {
-      width: 10px;
-      height: 10px;
-      color: var(--ink-white);
+    .intake__item:first-child {
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .intake__num {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 14px;
+      min-width: 20px;
       flex-shrink: 0;
     }
 
-    .js-ready .intake__field {
+    .js-ready .intake__item {
       opacity: 0;
       transform: translateY(8px);
       transition: opacity 400ms var(--ease-out-firm), transform 400ms var(--ease-out-firm);
     }
 
-    .js-ready .how-band.is-visible .intake__field {
+    .js-ready .how-band.is-visible .intake__item {
       opacity: 1;
       transform: translateY(0);
     }
 
-    .js-ready .how-band.is-visible .intake__field:nth-child(1) { transition-delay: 0ms; }
-    .js-ready .how-band.is-visible .intake__field:nth-child(2) { transition-delay: 70ms; }
-    .js-ready .how-band.is-visible .intake__field:nth-child(3) { transition-delay: 140ms; }
-    .js-ready .how-band.is-visible .intake__field:nth-child(4) { transition-delay: 210ms; }
-    .js-ready .how-band.is-visible .intake__field:nth-child(5) { transition-delay: 280ms; }
+    .js-ready .how-band.is-visible .intake__item:nth-child(1) { transition-delay: 0ms; }
+    .js-ready .how-band.is-visible .intake__item:nth-child(2) { transition-delay: 70ms; }
+    .js-ready .how-band.is-visible .intake__item:nth-child(3) { transition-delay: 140ms; }
+    .js-ready .how-band.is-visible .intake__item:nth-child(4) { transition-delay: 210ms; }
+    .js-ready .how-band.is-visible .intake__item:nth-child(5) { transition-delay: 280ms; }
+
+    .how__steps {
+      margin-top: 56px;
+      max-width: 760px;
+    }
+
+    .how__steps-label {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: var(--ink-white);
+      margin-bottom: 10px;
+    }
+
+    .how__steps-list {
+      list-style: none;
+    }
+
+    .how__step {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+      padding: 15px 2px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 16px;
+      line-height: 1.45;
+      color: var(--ink-soft-white);
+    }
+
+    .how__step:first-child {
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .how__step-num {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 14px;
+      min-width: 20px;
+      flex-shrink: 0;
+    }
+
+    .faq__num-row {
+      margin-bottom: 18px;
+    }
 
     .how__avatars {
       margin-top: 40px;
@@ -546,10 +605,10 @@
     }
 
     .deliverables__blurb {
-      font-size: 14px;
-      line-height: 21px;
+      font-size: 15px;
+      line-height: 22px;
       font-weight: 400;
-      color: var(--ink-muted);
+      color: var(--ink-muted-light);
       max-width: 265px;
     }
 
@@ -567,7 +626,7 @@
 
     .tag {
       display: inline-block;
-      font-size: 12px;
+      font-size: 14px;
       line-height: 1.2;
       font-weight: 400;
       color: var(--ink-dark);
@@ -623,10 +682,10 @@
 
     .ad-type__desc {
       margin-top: 8px;
-      font-size: 14px;
-      line-height: 21px;
+      font-size: 15px;
+      line-height: 22px;
       font-weight: 400;
-      color: var(--ink-muted);
+      color: var(--ink-muted-light);
       max-width: 480px;
     }
 
@@ -652,7 +711,7 @@
     .js-ready .deliverables-card.is-visible .ad-type:nth-child(4) .ad-type__icon { transition-delay: 500ms; }
     .js-ready .deliverables-card.is-visible .ad-type:nth-child(4) .ad-type__text { transition-delay: 550ms; }
 
-    /* 04 / Why work with us */
+    /* 04 / Why us */
     .benefits-wrap {
       margin-top: 64px;
     }
@@ -717,40 +776,11 @@
 
     .benefit__copy {
       margin-top: 12px;
-      font-size: 14px;
-      line-height: 21px;
+      font-size: 15px;
+      line-height: 22px;
       font-weight: 400;
       color: var(--ink-muted);
       max-width: 410px;
-    }
-
-    /* Testimonial */
-    .testimonial {
-      margin-top: auto;
-      padding-top: 72px;
-      max-width: 470px;
-    }
-
-    .testimonial__quote-mark {
-      display: block;
-      width: 35px;
-      height: 28px;
-      color: var(--accent);
-    }
-
-    .testimonial__quote-mark--open {
-      margin-bottom: 14px;
-    }
-
-    .testimonial__quote-mark--close {
-      margin-top: 16px;
-    }
-
-    .testimonial__text {
-      font-size: 16px;
-      line-height: 24px;
-      font-weight: 400;
-      color: var(--ink-white);
     }
 
     /* FAQ */
@@ -827,7 +857,7 @@
       padding-bottom: 28px;
       font-size: 16px;
       line-height: 24px;
-      color: var(--ink-muted);
+      color: var(--ink-muted-light);
       max-width: 720px;
     }
 
@@ -935,7 +965,7 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      font-size: 12px;
+      font-size: 14px;
       color: var(--ink-muted);
       transition: color 150ms ease;
     }
@@ -1011,12 +1041,8 @@
       display: flex;
       align-items: center;
       gap: 32px;
-      font-size: 10px;
+      font-size: 12px;
       color: var(--ink-muted);
-    }
-
-    .footer__legal a {
-      text-decoration: underline;
     }
 
     /* Responsive */
@@ -1052,7 +1078,7 @@
       }
 
       .nav__link {
-        font-size: 12px;
+        font-size: 14px;
       }
 
       .hero {
@@ -1229,7 +1255,7 @@
 
       .js-ready .hero__headline .line-inner,
       .js-ready .price-card,
-      .js-ready .intake__field,
+      .js-ready .intake__item,
       .js-ready .deliverables__rule,
       .js-ready .ad-type__icon,
       .js-ready .ad-type__text,
@@ -1281,7 +1307,7 @@
     <section class="hero">
       <div class="hero__promise-wrap">
         <div class="container">
-          <p class="hero__promise">Our UGC and ads studio for founders and e-commerce brands.</p>
+          <p class="hero__promise">A UGC-style and paid-ad studio for founders and e-commerce brands</p>
         </div>
       </div>
 
@@ -1289,7 +1315,7 @@
         <div class="hero__frame">
           <img
             class="hero__img"
-            data-img="0"
+           
             src="assets/img-0.jpg"
             alt="Smiling dark-haired woman in large dark sunglasses, a cream ribbed knit sweater and a fine gold chain against a soft warm beige interior"
             width="1376"
@@ -1297,8 +1323,8 @@
           >
           <div class="hero__scrim" aria-hidden="true"></div>
           <h1 class="hero__headline">
-            <span class="line-mask"><span class="line-inner">Premium UGC and ads</span></span>
-            <span class="line-mask"><span class="line-inner">content made simple.</span></span>
+            <span class="line-mask"><span class="line-inner">Premium short-form UGC-style video ads,</span></span>
+            <span class="line-mask"><span class="line-inner">made simple.</span></span>
           </h1>
         </div>
       </div>
@@ -1314,22 +1340,22 @@
             <span>01</span>
             <span>/ The Pilot Pack</span>
           </div>
-          <h2 class="pilot__statement">Three high-converting ads<br>for a flat $950.</h2>
-          <p class="pilot__intro">Perfect for testing creative, launching a product, or scaling paid ads.</p>
+          <h2 class="pilot__statement">You get three finished ads, each built<br>on a distinct concept, for a flat $950.</h2>
+          <p class="pilot__intro">Use the ads to test creative or support a product launch.</p>
 
           <!-- Price Card -->
           <div class="price-card" data-reveal>
             <h3 class="price-card__title">The Pilot Pack</h3>
             <div class="price-card__amount">$950</div>
-            <p class="price-card__per">Per project</p>
+            <p class="price-card__per">Flat fee · No quotes</p>
             <div class="price-card__rule" aria-hidden="true"></div>
             <a href="#request" class="btn-yellow price-card__cta">Request the $950 Pilot Pack</a>
             <ul class="price-card__checklist">
-              <li>( 3x finished ads, ready to run</li>
-              <li>( 3x distinct concepts, not variations</li>
-              <li>( Paid-ad usage rights included</li>
-              <li>( Delivered in 5 business days</li>
-              <li>( 1 round of revisions per ad</li>
+              <li><span class="price-card__check" aria-hidden="true">✓</span><span>Three finished ads</span></li>
+              <li><span class="price-card__check" aria-hidden="true">✓</span><span>Three distinct concepts — not variations or cuts</span></li>
+              <li><span class="price-card__check" aria-hidden="true">✓</span><span>Paid-ad usage rights included — no time limit</span></li>
+              <li><span class="price-card__check" aria-hidden="true">✓</span><span>Delivered within five business days — once both your product (or clear photos and a product link) and your completed intake answers are in hand</span></li>
+              <li><span class="price-card__check" aria-hidden="true">✓</span><span>One revision round per ad — execution tweaks to the same concept only</span></li>
             </ul>
           </div>
         </div>
@@ -1344,57 +1370,40 @@
           </div>
 
           <div class="how__grid">
-            <h2 class="how__heading">We keep things simple, fast,<br>and fully handled for you.</h2>
+            <h2 class="how__heading">We keep the process simple and fast,<br>from intake to delivery of your three finished ads.</h2>
 
             <div class="intake">
-              <p class="intake__label">What we need from you</p>
-              <div class="intake__list">
-                <div class="intake__field">
-                  <span>Product or link</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="6 9 12 15 18 9"></polyline>
-                  </svg>
-                </div>
-                <div class="intake__field">
-                  <span>Goal or angle</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="6 9 12 15 18 9"></polyline>
-                  </svg>
-                </div>
-                <div class="intake__field">
-                  <span>Target audience</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="6 9 12 15 18 9"></polyline>
-                  </svg>
-                </div>
-                <div class="intake__field">
-                  <span>Brand voice or vibe</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="6 9 12 15 18 9"></polyline>
-                  </svg>
-                </div>
-                <div class="intake__field">
-                  <span>Any must-includes</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="6 9 12 15 18 9"></polyline>
-                  </svg>
-                </div>
-              </div>
+              <p class="intake__label">What we need before production starts</p>
+              <ol class="intake__list">
+                <li class="intake__item"><span class="intake__num" aria-hidden="true">1</span><span>Your completed intake answers, submitted with your request</span></li>
+                <li class="intake__item"><span class="intake__num" aria-hidden="true">2</span><span>Your product, shipped only after we reply within one business day with shipping details — or clear photos and a product link</span></li>
+              </ol>
             </div>
+          </div>
+
+          <div class="how__steps">
+            <p class="how__steps-label">Step by step</p>
+            <ol class="how__steps-list">
+              <li class="how__step"><span class="how__step-num" aria-hidden="true">1</span><span>Request the $950 Pilot Pack and complete the intake.</span></li>
+              <li class="how__step"><span class="how__step-num" aria-hidden="true">2</span><span>We reply within one business day to confirm and share shipping details.</span></li>
+              <li class="how__step"><span class="how__step-num" aria-hidden="true">3</span><span>Ship your product or send clear photos and a product link.</span></li>
+              <li class="how__step"><span class="how__step-num" aria-hidden="true">4</span><span>Receive three finished ads within five business days once both your product (or clear photos and a product link) and your completed intake answers are in hand.</span></li>
+              <li class="how__step"><span class="how__step-num" aria-hidden="true">5</span><span>Use your one revision round per ad for execution tweaks to the same concept only.</span></li>
+            </ol>
           </div>
 
           <div class="how__avatars">
             <div class="avatar">
-              <img data-img="1" src="assets/img-2.jpg" alt="Creator portrait, dark-haired woman in black" width="38" height="38">
+              <img src="assets/img-2.jpg" alt="Creator portrait, dark-haired woman in black" width="38" height="38">
             </div>
             <div class="avatar">
-              <img data-img="1" src="assets/img-3.jpg" alt="Creator portrait, dark-haired man in black" width="38" height="38">
+              <img src="assets/img-3.jpg" alt="Creator portrait, dark-haired man in black" width="38" height="38">
             </div>
             <div class="avatar">
-              <img data-img="1" src="assets/img-4.jpg" alt="Creator portrait, long-haired brunette" width="38" height="38">
+              <img src="assets/img-4.jpg" alt="Creator portrait, long-haired brunette" width="38" height="38">
             </div>
             <div class="avatar">
-              <img data-img="1" src="assets/img-5.jpg" alt="Creator portrait, dark-haired man" width="38" height="38">
+              <img src="assets/img-5.jpg" alt="Creator portrait, dark-haired man" width="38" height="38">
             </div>
           </div>
         </div>
@@ -1411,13 +1420,9 @@
 
             <div class="deliverables__grid">
               <div>
-                <p class="deliverables__blurb">One flat fee gets you three high-performing assets, each built for a different stage of the funnel.</p>
+                <p class="deliverables__blurb">One flat $950 fee gets you three finished ads built around three distinct concepts — not variations or cuts.</p>
                 <div class="avatar avatar--light avatar--bw deliverables__avatar">
-                  <img data-img="1" src="assets/img-6.jpg" alt="Black and white creator portrait" width="38" height="38">
-                </div>
-                <div class="deliverables__tags">
-                  <span class="tag">TikTok-style ads</span>
-                  <span class="tag">Three distinct concepts</span>
+                  <img src="assets/img-6.jpg" alt="Black and white creator portrait" width="38" height="38">
                 </div>
               </div>
 
@@ -1430,8 +1435,8 @@
                       <line x1="10" y1="18.5" x2="14" y2="18.5"></line>
                     </svg>
                     <div class="ad-type__text">
-                      <h3 class="ad-type__name">Scroll-Stopping UGC Video</h3>
-                      <p class="ad-type__desc">Short-form video built to stop the feed and drive clicks.</p>
+                      <h3 class="ad-type__name">Short-Form UGC-Style Video Ads</h3>
+                      <p class="ad-type__desc">Each video shows your product in use.</p>
                     </div>
                   </div>
 
@@ -1441,8 +1446,8 @@
                       <polygon points="10 8.5 16 12 10 15.5 10 8.5"></polygon>
                     </svg>
                     <div class="ad-type__text">
-                      <h3 class="ad-type__name">High-Converting Paid Ads</h3>
-                      <p class="ad-type__desc">Full ad creatives designed to hook, hold, and convert.</p>
+                      <h3 class="ad-type__name">Paid-Ad Usage Rights Included</h3>
+                      <p class="ad-type__desc">All three ads include paid-ad usage rights with no time limit.</p>
                     </div>
                   </div>
 
@@ -1454,7 +1459,7 @@
                     </svg>
                     <div class="ad-type__text">
                       <h3 class="ad-type__name">Concepts, Not Cuts</h3>
-                      <p class="ad-type__desc">Three different reasons to buy, so you can test which one converts.</p>
+                      <p class="ad-type__desc">Each ad takes a different creative approach, so you can test the concepts against one another.</p>
                     </div>
                   </div>
 
@@ -1464,8 +1469,8 @@
                       <circle cx="12" cy="13" r="3.5"></circle>
                     </svg>
                     <div class="ad-type__text">
-                      <h3 class="ad-type__name">Reusable Brand Assets</h3>
-                      <p class="ad-type__desc">Content you can repurpose across campaigns and channels.</p>
+                      <h3 class="ad-type__name">One Revision Round Per Ad</h3>
+                      <p class="ad-type__desc">Every ad includes one revision round for execution tweaks to the same concept only.</p>
                     </div>
                   </div>
                 </div>
@@ -1475,40 +1480,40 @@
         </div>
       </section>
 
-      <!-- 04 / Why work with us -->
+      <!-- 04 / Why us -->
       <section id="why-us" class="section-pad benefits-wrap">
         <div class="container">
           <div class="benefits-card" data-reveal>
             <div class="num-row">
               <span>04</span>
-              <span>/ Why work with us</span>
+              <span>/ Why us</span>
             </div>
 
-            <h2 class="benefits__heading">Most agencies overpromise and underdeliver.<br>We focus on speed, clarity, and results.</h2>
+            <h2 class="benefits__heading">Three finished ads, one flat $950 fee —<br>delivered within five business days once both your product (or clear photos and a product link) and your completed intake answers are in hand.</h2>
 
             <div class="benefits__grid">
               <div class="benefit">
                 <div class="benefit__rule" aria-hidden="true"></div>
                 <h3 class="benefit__title">Fast Turnaround</h3>
-                <p class="benefit__copy">Your three finished ads land in five business days, keeping your campaign on schedule without sacrificing quality.</p>
+                <p class="benefit__copy">We deliver your three finished ads within five business days once both your product (or clear photos and a product link) and your completed intake answers are in hand.</p>
               </div>
 
               <div class="benefit">
                 <div class="benefit__rule" aria-hidden="true"></div>
                 <h3 class="benefit__title">Clear Process</h3>
-                <p class="benefit__copy">No endless emails or unclear timelines. You'll know exactly what's happening, when, and what to expect at every step.</p>
+                <p class="benefit__copy">We reply within one business day to confirm and share shipping details. Your five-business-day delivery window starts once both your product (or clear photos and a product link) and your completed intake answers are in hand.</p>
               </div>
 
               <div class="benefit">
                 <div class="benefit__rule" aria-hidden="true"></div>
-                <h3 class="benefit__title">Built for Conversion</h3>
-                <p class="benefit__copy">Every piece of content is crafted with your audience and goals in mind. We focus on hooks, storytelling, and visuals that drive engagement, not just aesthetics.</p>
+                <h3 class="benefit__title">Creative Built Around Your Intake</h3>
+                <p class="benefit__copy">We use your completed intake answers to develop three distinct ad concepts.</p>
               </div>
 
               <div class="benefit">
                 <div class="benefit__rule" aria-hidden="true"></div>
                 <h3 class="benefit__title">Flat, Transparent Pricing</h3>
-                <p class="benefit__copy">No hidden costs or surprise invoices. You approve the final quote upfront, and that's it. Simple, predictable, and stress-free.</p>
+                <p class="benefit__copy">You pay $950 flat, with no quotes or hidden costs.</p>
               </div>
             </div>
           </div>
@@ -1520,29 +1525,33 @@
     <!-- FAQ -->
     <section id="faq" class="faq">
       <div class="container">
+        <div class="num-row num-row--dark faq__num-row">
+          <span>05</span>
+          <span>/ FAQ</span>
+        </div>
         <h2 class="faq__heading">Questions? We've got<br>answers.</h2>
 
         <div class="faq__list">
           <div class="faq__item">
             <button type="button" class="faq__trigger" aria-expanded="false">
-              <span class="faq__question">How fast will I receive my content?</span>
+              <span class="faq__question">How fast will I receive my ads?</span>
               <span class="faq__plus" aria-hidden="true">+</span>
             </button>
             <div class="faq__panel">
               <div class="faq__panel-inner">
-                <p class="faq__answer">Five business days from the moment we have your product (or clear photos and a product link) and your completed intake in hand. We reply within one business day to confirm everything.</p>
+                <p class="faq__answer">Once you submit your request and complete the intake, we reply within one business day to confirm and share shipping details. From there, ship your product or send clear photos and a product link. Once both your product (or clear photos and a product link) and your completed intake answers are in hand, you'll receive your three finished ads within five business days.</p>
               </div>
             </div>
           </div>
 
           <div class="faq__item">
             <button type="button" class="faq__trigger" aria-expanded="false">
-              <span class="faq__question">What platforms is the content optimized for?</span>
+              <span class="faq__question">Are paid-ad usage rights included?</span>
               <span class="faq__plus" aria-hidden="true">+</span>
             </button>
             <div class="faq__panel">
               <div class="faq__panel-inner">
-                <p class="faq__answer">Every ad is delivered ready to run on Meta (Instagram and Facebook), TikTok, and YouTube Shorts, with paid-ad usage rights included and no time limit.</p>
+                <p class="faq__answer">Yes. Paid-ad usage rights are included for all three ads, with no time limit.</p>
               </div>
             </div>
           </div>
@@ -1554,7 +1563,7 @@
             </button>
             <div class="faq__panel">
               <div class="faq__panel-inner">
-                <p class="faq__answer">Yes. One round of revisions per ad is included in the $950 flat fee, covering pacing, captions, hook adjustments, or CTA tweaks.</p>
+                <p class="faq__answer">Yes. One revision round per ad is included in the $950 flat fee and covers execution tweaks to the same concept only. A brand-new concept is a new pack or a new quote.</p>
               </div>
             </div>
           </div>
@@ -1566,22 +1575,11 @@
             </button>
             <div class="faq__panel">
               <div class="faq__panel-inner">
-                <p class="faq__answer">Request the $950 Pilot Pack, answer our short intake, and ship us your product—or send clear photos and a product link instead. We reply within one business day and no call is required.</p>
+                <p class="faq__answer">Request the $950 Pilot Pack and complete the intake. We reply within one business day to confirm and share shipping details. From there, ship your product or send clear photos and a product link.</p>
               </div>
             </div>
           </div>
 
-          <div class="faq__item">
-            <button type="button" class="faq__trigger" aria-expanded="false">
-              <span class="faq__question">What if I'm not satisfied with the final product?</span>
-              <span class="faq__plus" aria-hidden="true">+</span>
-            </button>
-            <div class="faq__panel">
-              <div class="faq__panel-inner">
-                <p class="faq__answer">Each Pilot Pack includes three distinct concepts—three different reasons to buy, not cuts of one idea—plus a revision round per ad so every deliverable lands on brief.</p>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </section>
@@ -1591,7 +1589,7 @@
       <div class="closing__frame">
         <img
           class="closing__img"
-          data-img="2"
+         
           src="assets/img-1.jpg"
           alt="Smiling dark-haired woman in a black strapless top with a gold chain and fine bracelet against a warm beige wall in soft natural light"
           width="1376"
@@ -1629,7 +1627,7 @@
               <line x1="8" y1="2" x2="8" y2="6"></line>
               <line x1="3" y1="10" x2="21" y2="10"></line>
             </svg>
-            <span>Schedule a call</span>
+            <span>Have a question? Book a 20-minute intro call</span>
           </a>
         </div>
       </div>
@@ -1638,24 +1636,20 @@
 
       <div class="footer__mid">
         <div class="footer__socials">
-          <a href="#" class="social-disc" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
-              <rect x="2" y="9" width="4" height="12"></rect>
-              <circle cx="4" cy="4" r="2"></circle>
+          <a href="https://x.com/quellcontent" class="social-disc" aria-label="X">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644z"></path>
             </svg>
           </a>
-          <a href="#" class="social-disc" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
-              <circle cx="12" cy="12" r="4"></circle>
-              <circle cx="17.5" cy="6.5" r="0.5"></circle>
-            </svg>
-          </a>
-          <a href="#" class="social-disc" aria-label="YouTube">
+          <a href="https://www.youtube.com/channel/UCIon-MpA00kULPOFmwfQJtw" class="social-disc" aria-label="YouTube">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="2" y="5" width="20" height="14" rx="4"></rect>
               <polygon points="10 9 15 12 10 15 10 9"></polygon>
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/1205037042700572" class="social-disc" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
             </svg>
           </a>
         </div>
@@ -1673,7 +1667,6 @@
 
     <div class="footer__legal">
       <span>© 2026 Quell Content. All rights reserved.</span>
-      <a href="#">Terms &amp; Conditions</a>
     </div>
   </footer>
 
