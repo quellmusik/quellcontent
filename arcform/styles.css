@@ -112,6 +112,7 @@ a{color:var(--cobalt);}
   max-width:36rem;
 }
 .hero-proof{
+  flex-wrap:wrap;
   position:absolute;z-index:2;
   right:var(--pad);
   bottom:clamp(2.5rem,6vw,4.5rem);
@@ -368,4 +369,12 @@ a{color:var(--cobalt);}
   .stat-figure{white-space:normal;}
   .hero{min-height:92vh;}
   .hero-nav{font-size:.9rem;}
+}
+
+.hero-proof-note{
+  flex:0 0 100%;
+  margin-top:.9rem;
+  font-size:.8rem;
+  letter-spacing:.02em;
+  color:#DCE6F7;
 }
