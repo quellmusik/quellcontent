@@ -58,10 +58,10 @@ twq('config','rj8gh');
     </div>
     <div class="container hero__in">
       <div class="hero__text settle">
-        <h1>If it lives online, we make it.</h1>
+        <h1>Three product ads for your next DTC campaign.</h1>
         <p class="lead">Send us your product. Get three finished ads back in five business days — then test which ones convert.</p>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="#contact">Email for a quote</a>
+          <a class="btn btn--primary" href="#pilot">See what’s included</a>
           <a class="btn btn--secondary" href="#work">See the work</a>
         </div>
       </div>
@@ -81,10 +81,45 @@ twq('config','rj8gh');
         <div class="offer__body">
           <h2>The Pilot Pack</h2>
           <p class="lead">Three finished ads at one flat price, delivered in five business days.</p>
+          <div class="offer__includes">
+            <h3>What’s included</h3>
+            <ul>
+              <li>Three different ads — three different reasons to buy your product. Not three cuts of one ad.</li>
+              <li>Paid-ad usage rights included, with no time limit. Run the ads as long as you want.</li>
+              <li>One round of revisions on each ad — tweaks to the concept. A brand-new concept is a new pack.</li>
+              <li>Your five business days start when your product (or its photos and link) and your intake answers are both in.</li>
+              <li>Ship us the product. Can’t ship it? Clear photos plus your product link work for many products — we decide together at intake.</li>
+            </ul>
+          </div>
           <div class="offer__actions">
-            <a class="btn btn--primary" href="#contact">Start with the Pilot Pack</a>
+            <a class="btn btn--primary" href="#contact" data-offer="pilot">Start with the Pilot Pack</a>
           </div>
         </div>
+      </div>
+      <div class="pack-sample">
+        <h3 class="pack-sample__title">Sample pack — one product, three concepts</h3>
+        <p class="pack-sample__intro">One portable speaker, three different reasons to buy it. Same product, same brand — the angle changes, so you can test which reason your buyers respond to.</p>
+        <ul class="pack-sample__grid">
+          <li>
+            <figure class="pack-sample__item">
+              <img src="assets/sample-pack/speaker-concept-1-portability.jpg" alt="Sample ad for a portable speaker: “Take your sound outside”" width="1080" height="1350" loading="lazy">
+              <figcaption><strong>Concept 1 — Portability.</strong> “Take your sound outside” sells where the speaker goes: out of the house, into the day.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="pack-sample__item">
+              <img src="assets/sample-pack/speaker-concept-2-bass.jpg" alt="Sample ad for a portable speaker: “A little more bass”" width="1080" height="1350" loading="lazy">
+              <figcaption><strong>Concept 2 — Sound.</strong> “A little more bass” sells how it sounds: the spec a music lover actually cares about.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="pack-sample__item">
+              <img src="assets/sample-pack/speaker-concept-3-any-room.jpg" alt="Sample ad for a portable speaker: “One speaker. Any room.”" width="1080" height="1350" loading="lazy">
+              <figcaption><strong>Concept 3 — Versatility.</strong> “One speaker. Any room.” sells what it replaces: a speaker in every room.</figcaption>
+            </figure>
+          </li>
+        </ul>
+        <p class="note">Sample pack: still ads made in-house for a sample product, shown so you can judge the three-concept format before you order.</p>
       </div>
     </div>
   </section>
@@ -309,23 +344,40 @@ twq('config','rj8gh');
         <h2>Work with us</h2>
         <p class="lead">Want to grow? We’ll figure it out.</p>
       </div>
-      <form class="quote-form" action="https://formsubmit.co/8cc1d2620f283afe5035e2fe62ccf24f" method="POST">
-        <input type="hidden" name="_subject" value="Quote request — quellcontent.com">
-        <label>What do you sell?
-          <input type="text" name="what_you_sell" required>
-        </label>
-        <label>What do you need?
-          <textarea name="what_you_need" rows="5" required></textarea>
-        </label>
-        <label>Budget
-          <input type="text" name="budget">
-        </label>
-        <label>Your email
-          <input type="email" name="email" required>
-        </label>
-        <div class="quote-form__actions">
-          <button class="btn btn--primary" type="submit">Request a quote</button>
+      <form class="quote-form" id="quote-form" action="https://formsubmit.co/8cc1d2620f283afe5035e2fe62ccf24f" method="POST">
+        <input type="hidden" name="_subject" id="form-subject" value="Quote request — quellcontent.com">
+        <h3 class="quote-form__head" id="form-head">Request a quote</h3>
+        <div class="form-set" data-set="generic">
+          <label>What do you sell?
+            <input type="text" name="what_you_sell" required>
+          </label>
+          <label>What do you need?
+            <textarea name="what_you_need" rows="5" required></textarea>
+          </label>
+          <label>Budget
+            <input type="text" name="budget">
+          </label>
+          <label>Your email
+            <input type="email" name="email" required>
+          </label>
         </div>
+        <div class="form-set" data-set="pilot" hidden>
+          <input type="hidden" name="package" value="Pilot Pack — $950" disabled>
+          <label>Product link
+            <input type="url" name="product_link" placeholder="https://your-store.com/product" required disabled>
+          </label>
+          <label>Your email
+            <input type="email" name="email" required disabled>
+          </label>
+          <label>Launch timing <span class="quote-form__optional">(optional)</span>
+            <input type="text" name="launch_timing" placeholder="When do you want to run these ads?" disabled>
+          </label>
+        </div>
+        <div class="quote-form__actions">
+          <button class="btn btn--primary" type="submit" id="form-submit">Request a quote</button>
+          <p class="quote-form__promise">We reply within one business day.</p>
+        </div>
+        <p class="quote-form__switch" id="form-switch" hidden>Ordering something custom instead? <a href="#contact" data-offer="generic">Use the general form</a>.</p>
       </form>
       <p class="contact__alt">Prefer email? <a href="mailto:quote@quellcontent.com">quote@quellcontent.com</a></p>
       <p class="contact__x">Or DM on X, <a href="https://x.com/quellcontent">@quellcontent</a></p>
@@ -424,6 +476,37 @@ document.querySelectorAll('[data-loop]').forEach((el) => {
   closeBtn.addEventListener('click', close);
   box.addEventListener('click', (e) => { if (e.target === box) close(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !box.hidden) close(); });
+})();
+</script>
+<script>
+(() => {
+  const form = document.getElementById('quote-form');
+  if (!form) return;
+  const head = document.getElementById('form-head');
+  const subject = document.getElementById('form-subject');
+  const submit = document.getElementById('form-submit');
+  const switchLine = document.getElementById('form-switch');
+  const sets = {
+    generic: form.querySelector('[data-set="generic"]'),
+    pilot: form.querySelector('[data-set="pilot"]')
+  };
+  const setMode = (mode) => {
+    const pilot = mode === 'pilot';
+    for (const [name, set] of Object.entries(sets)) {
+      const active = (name === 'pilot') === pilot;
+      set.hidden = !active;
+      set.querySelectorAll('input, textarea').forEach((f) => { f.disabled = !active; });
+    }
+    head.textContent = pilot ? 'Request the $950 Pilot Pack' : 'Request a quote';
+    subject.value = pilot ? 'Pilot Pack request — quellcontent.com' : 'Quote request — quellcontent.com';
+    submit.textContent = pilot ? 'Request the Pilot Pack' : 'Request a quote';
+    switchLine.hidden = !pilot;
+    form.dataset.mode = pilot ? 'pilot' : 'generic';
+  };
+  document.querySelectorAll('[data-offer]').forEach((a) => {
+    a.addEventListener('click', () => setMode(a.dataset.offer === 'pilot' ? 'pilot' : 'generic'));
+  });
+  if (new URLSearchParams(location.search).get('pack') === 'pilot') setMode('pilot');
 })();
 </script>
 </body>
