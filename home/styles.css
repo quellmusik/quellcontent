@@ -50,7 +50,7 @@ h3 { font-weight: 500; }
 .hero__text .lead { margin-top: var(--space-lg); color: var(--color-ink-2); }
 .hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-md); margin-top: var(--space-xl); }
 .hero__tools { position: absolute; right: var(--gutter); bottom: var(--space-xl); z-index: var(--z-raised); display: flex; align-items: center; gap: var(--space-md); }
-.hero__caption { font-size: var(--text-sm); color: var(--color-muted); }
+.hero__caption { font-size: var(--text-sm); color: var(--color-ink-2); text-shadow: 0 1px 8px rgba(0,0,0,.55); }
 .hero__pause { min-height: 44px; padding: 0 var(--space-md); background: color-mix(in oklab, var(--color-paper) 72%, transparent); border-color: var(--color-rule-2); font-size: var(--text-sm); }
 .hero__pause:hover { background: var(--color-paper-2); }
 html:not(.js) .hero__pause { display: none; }
@@ -68,7 +68,7 @@ html:not(.js) .hero__pause { display: none; }
 .head-split h2 { grid-column: 1 / 6; }
 .head-split .lead { grid-column: 7 / 13; align-self: end; color: var(--color-ink-2); }
 @media (max-width: 60rem) { .head-split h2, .head-split .lead { grid-column: 1 / 13; } .head-split .lead { margin-top: var(--space-lg); } }
-.note { margin-top: var(--space-xl); font-size: var(--text-sm); color: var(--color-muted); }
+.note { margin-top: var(--space-xl); font-size: var(--text-sm); color: var(--color-ink-2); }
 .head-stacked .lead { margin-top: var(--space-lg); color: var(--color-ink-2); }
 
 /* The case: the UGC set as a rail that runs past the container's edge */
@@ -83,16 +83,6 @@ html:not(.js) .hero__pause { display: none; }
 .spot__tri { width: 15px; height: 18px; background: var(--color-ink); clip-path: polygon(0 0, 100% 50%, 0 100%); }
 .spot__name { margin-top: var(--space-md); font-weight: 500; }
 .spot__kind { margin-top: var(--space-2xs); font-size: var(--text-sm); color: var(--color-muted); }
-
-/* The work: an index of projects, each row opening the finished piece */
-.index { margin-top: var(--space-2xl); border-top: var(--rule-hair) solid var(--color-rule); }
-.row { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap-columns); align-items: center; padding-block: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); text-decoration: none; transition: background-color var(--dur-short) var(--ease-out); }
-.row:hover { background: var(--color-paper-2); }
-.row__main { grid-column: 1 / 10; }
-.row__name { display: block; font-family: var(--font-display); font-size: var(--text-title); font-weight: 500; letter-spacing: var(--tracking-display); }
-.row__kind { display: block; margin-top: var(--space-2xs); font-size: var(--text-sm); color: var(--color-muted); }
-.row__thumb { grid-column: 10 / 13; justify-self: end; width: 120px; aspect-ratio: 4 / 5; margin: 0; }
-@media (max-width: 60rem) { .row__main { grid-column: 1 / 9; } .row__thumb { grid-column: 9 / 13; width: 96px; } }
 
 /* Services: the head beside the list, rows on the ground */
 .split-head__head { grid-column: 1 / 5; }
@@ -124,10 +114,7 @@ html:not(.js) .hero__pause { display: none; }
 .offer__actions { margin-top: var(--space-xl); }
 @media (max-width: 60rem) { .offer__fig, .offer__body { grid-column: 1 / 13; } .offer__body { margin-top: var(--space-xl); } }
 
-/* The close: the job itself, an email address set large */
-.contact__mail { margin-top: var(--space-2xl); font-family: var(--font-display); font-weight: var(--display-weight); font-size: clamp(var(--text-lg), 7.2vw, var(--text-display)); letter-spacing: var(--tracking-display); line-height: 1.04; overflow-wrap: break-word; min-width: 0; }
-.contact__mail a { text-decoration: none; }
-.contact__mail a:hover { text-decoration: underline; text-decoration-color: var(--color-accent); }
+/* The close: alternate contact lines under the form */
 .contact__x { margin-top: var(--space-lg); color: var(--color-ink-2); }
 .contact__x a:hover { text-decoration-color: var(--color-accent); }
 
@@ -156,7 +143,6 @@ html:not(.js) .hero__pause { display: none; }
 .card__tri { width: 15px; height: 18px; background: var(--color-ink); clip-path: polygon(0 0, 100% 50%, 0 100%); }
 .card__name { display: block; margin-top: var(--space-md); font-family: var(--font-display); font-size: var(--text-title); font-weight: 500; letter-spacing: var(--tracking-display); }
 .card__kind { display: block; margin-top: var(--space-2xs); font-size: var(--text-sm); color: var(--color-ink-2); }
-#work .note { color: var(--color-ink-2); }
 @media (max-width: 60rem) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 .lightbox { position: fixed; inset: 0; z-index: var(--z-modal); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-md); padding: var(--space-lg); background: color-mix(in oklab, var(--color-paper) 90%, transparent); }
@@ -188,9 +174,10 @@ html:not(.js) .hero__pause { display: none; }
 .pack-sample__item img { width: 100%; box-shadow: var(--shadow-card); }
 .pack-sample__item figcaption { margin-top: var(--space-md); color: var(--color-ink-2); font-size: var(--text-sm); line-height: 1.5; }
 .pack-sample__item figcaption strong { color: var(--color-ink); font-weight: 600; }
+.pack-sample .note { font-size: var(--text-md); color: var(--color-ink-2); }
 @media (max-width: 60rem) { .pack-sample__grid { grid-template-columns: 1fr; max-width: 26rem; } }
 .quote-form__head { margin-bottom: var(--space-xs); }
-.quote-form__optional { color: var(--color-muted); font-weight: 400; }
+.quote-form__optional, .quote-form__req { color: var(--color-muted); font-weight: 400; }
 .quote-form__actions { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-lg); }
 .quote-form__promise { color: var(--color-ink-2); }
 .quote-form__switch { color: var(--color-ink-2); }
