@@ -1,196 +1,1762 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Pilot Pack — Quell Content</title>
-  <meta name="description" content="The Pilot Pack: three ready-to-run vertical product ads, each in two hook variants — six finished files, script and voiceover included, delivered in five business days. $950 flat.">
+  <meta name="description" content="The Pilot Pack: three finished product ads — three distinct concepts, not variations — ready to run, with paid-ad usage rights included and one revision round per ad, delivered in five business days. $950 flat.">
   <link rel="canonical" href="https://quellcontent.com/pilot-pack/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Quell Content">
   <meta property="og:url" content="https://quellcontent.com/pilot-pack/">
   <meta property="og:title" content="The Pilot Pack — Quell Content">
-  <meta property="og:description" content="Three vertical product ads, two hook variants each. Six finished files, one flat price, five business days.">
+  <meta property="og:description" content="The Pilot Pack: three finished product ads — three distinct concepts, not variations — ready to run, with paid-ad usage rights included and one revision round per ad, delivered in five business days. $950 flat.">
+  <meta property="og:image" content="https://quellcontent.com/pilot-pack/assets/img-0.jpg">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="The Pilot Pack — Quell Content">
-  <meta name="twitter:description" content="Three vertical product ads, two hook variants each. Six finished files, one flat price, five business days.">
-  <link rel="stylesheet" href="pilot-pack.css">
-  <script async src="https://cdn.jsdelivr.net/npm/@mux/mux-player"></script>
-<!-- X conversion tracking base code -->
-<script>
-!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
-twq('config','rj8gh');
-</script>
-<!-- End X conversion tracking base code -->
+  <meta name="twitter:description" content="The Pilot Pack: three finished product ads — three distinct concepts, not variations — ready to run, with paid-ad usage rights included and one revision round per ad, delivered in five business days. $950 flat.">
+  <script>!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');twq('config','rj8gh');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-white: #ffffff;
+      --bg-dark: #0d0b0c;
+      --bg-band: #242424;
+      --bg-price: #201e1f;
+      --bg-benefits: #242224;
+
+      --ink-dark: #0d0d0d;
+      --ink-white: #ffffff;
+      --ink-yellow-btn: #111111;
+      --ink-muted: #888888;
+
+      --rule-light: #eeeeee;
+      --rule-ad: #333333;
+      --rule-benefit: #444444;
+      --rule-mid: #aaaaaa;
+      --rule-band: #999999;
+
+      --accent: #f4ed5b;
+      --chip-light: #e9e9e9;
+      --chip-dark: #b7b7b7;
+
+      --photo-hero-bg: #c1b5a5;
+      --photo-closing-bg: #aa9f90;
+
+      --social-disc: #8d8d8d;
+      --social-glyph: #222222;
+
+      --col-width: 1048px;
+      --ease-out-firm: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-white);
+      color: var(--ink-dark);
+      font-family: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      background-color: var(--bg-white);
+      color: var(--ink-dark);
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--col-width);
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Buttons */
+    .btn-yellow {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--accent);
+      color: var(--ink-yellow-btn);
+      font-weight: 600;
+      font-size: 13px;
+      line-height: 1;
+      height: 46px;
+      padding: 0 20px;
+      border-radius: 11px;
+      white-space: nowrap;
+      transition: transform 120ms ease-out;
+    }
+
+    .btn-yellow:active {
+      transform: scale(0.97);
+    }
+
+    .btn-yellow--sm {
+      height: 36px;
+      padding: 0 14px;
+      border-radius: 8px;
+      font-size: 12px;
+    }
+
+    .btn-yellow--full {
+      width: 100%;
+      height: 36px;
+      padding: 0 14px;
+      border-radius: 8px;
+      font-size: 12px;
+    }
+
+    /* Navigation */
+    .nav {
+      background-color: var(--bg-white);
+      border-bottom: 1px solid var(--rule-light);
+      padding: 12px 24px;
+    }
+
+    .nav__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .nav__wordmark {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--ink-dark);
+      letter-spacing: -0.2px;
+      white-space: nowrap;
+    }
+
+    .nav__links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav__link {
+      position: relative;
+      font-size: 16px;
+      font-weight: 400;
+      color: var(--ink-dark);
+      padding: 4px 0;
+      white-space: nowrap;
+    }
+
+    .nav__link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 1px;
+      background-color: var(--ink-dark);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 180ms ease-out;
+    }
+
+    .nav__link:hover::after,
+    .nav__link:focus-visible::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    /* Hero */
+    .hero {
+      background-color: var(--bg-white);
+      padding-top: 48px;
+      padding-bottom: 0;
+    }
+
+    .hero__promise-wrap {
+      padding: 0 24px;
+    }
+
+    .hero__promise {
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 1.4;
+      letter-spacing: -0.3px;
+      color: var(--ink-dark);
+    }
+
+    .hero__media-wrap {
+      padding: 38px 32px 48px;
+    }
+
+    .hero__frame {
+      position: relative;
+      width: 100%;
+      min-height: 610px;
+      aspect-ratio: 2.3 / 1;
+      border-radius: 28px;
+      overflow: hidden;
+      background-color: var(--photo-hero-bg);
+    }
+
+    .hero__img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      will-change: transform, clip-path;
+    }
+
+    .hero__scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to top,
+        rgba(13, 11, 12, 0.42) 0%,
+        rgba(13, 11, 12, 0.12) 45%,
+        rgba(13, 11, 12, 0) 75%
+      );
+      pointer-events: none;
+    }
+
+    .hero__headline {
+      position: absolute;
+      left: 56px;
+      bottom: 58px;
+      max-width: 790px;
+      font-size: 76px;
+      line-height: 78px;
+      font-weight: 400;
+      letter-spacing: -4px;
+      color: var(--ink-white);
+    }
+
+    .line-mask {
+      display: block;
+      overflow: hidden;
+      padding-bottom: 4px;
+      margin-bottom: -4px;
+    }
+
+    .line-inner {
+      display: block;
+    }
+
+    /* Hero load animations */
+    .js-ready .hero__img {
+      clip-path: inset(100% 0 0 0);
+      transform: scale(1.04);
+      transition: clip-path 700ms var(--ease-out-firm), transform 700ms var(--ease-out-firm);
+    }
+
+    .js-ready.hero-loaded .hero__img {
+      clip-path: inset(0 0 0 0);
+      transform: scale(1);
+    }
+
+    .js-ready .hero__headline .line-inner {
+      transform: translateY(105%);
+      transition: transform 500ms var(--ease-out-firm);
+    }
+
+    .js-ready.hero-loaded .hero__headline .line-mask:nth-child(1) .line-inner {
+      transform: translateY(0);
+      transition-delay: 250ms;
+    }
+
+    .js-ready.hero-loaded .hero__headline .line-mask:nth-child(2) .line-inner {
+      transform: translateY(0);
+      transition-delay: 340ms;
+    }
+
+    /* Dark chapter */
+    .dark-chapter {
+      background-color: var(--bg-dark);
+      color: var(--ink-white);
+      padding-top: 110px;
+      padding-bottom: 130px;
+    }
+
+    .section-pad {
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+
+    /* Section number row */
+    .num-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--ink-white);
+    }
+
+    .num-row--dark {
+      color: var(--ink-dark);
+    }
+
+    /* 01 / The Pilot Pack */
+    .pilot__statement {
+      margin-top: 18px;
+      font-size: 48px;
+      line-height: 55px;
+      font-weight: 400;
+      letter-spacing: -2px;
+      color: var(--ink-white);
+    }
+
+    .pilot__intro {
+      margin-top: 12px;
+      font-size: 16px;
+      line-height: 24px;
+      font-weight: 400;
+      color: var(--ink-muted);
+    }
+
+    /* Price card */
+    .price-card {
+      margin-top: 32px;
+      background-color: var(--bg-price);
+      border-radius: 32px;
+      padding: 64px 62px 40px;
+      min-height: 720px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .js-ready .price-card {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 600ms var(--ease-out-firm), transform 600ms var(--ease-out-firm);
+    }
+
+    .js-ready .price-card.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .price-card__title {
+      font-size: 34px;
+      line-height: 1.15;
+      font-weight: 400;
+      letter-spacing: -1px;
+      color: var(--ink-white);
+    }
+
+    .price-card__amount {
+      margin-top: 118px;
+      font-size: 190px;
+      line-height: 190px;
+      font-weight: 400;
+      letter-spacing: -11px;
+      color: var(--ink-white);
+    }
+
+    .js-ready .price-card__amount {
+      letter-spacing: -4px;
+      transition: letter-spacing 800ms var(--ease-out-firm) 180ms;
+    }
+
+    .js-ready .price-card.is-visible .price-card__amount {
+      letter-spacing: -11px;
+    }
+
+    .price-card__per {
+      margin-top: 20px;
+      font-size: 12px;
+      line-height: 1.4;
+      font-weight: 400;
+      color: var(--ink-muted);
+    }
+
+    .price-card__rule {
+      width: 100%;
+      height: 1px;
+      background-color: var(--rule-mid);
+      margin-top: 20px;
+    }
+
+    .price-card__cta {
+      margin-top: 38px;
+    }
+
+    .price-card__checklist {
+      margin-top: 96px;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 12px;
+      line-height: 1.4;
+      font-weight: 400;
+      color: var(--ink-muted);
+    }
+
+    /* 02 / How it works */
+    .how-band {
+      margin-top: 80px;
+      background-color: var(--bg-band);
+      padding: 80px 24px;
+      border-bottom: 1px solid var(--rule-band);
+    }
+
+    .how__grid {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 110px;
+      align-items: center;
+    }
+
+    .how__heading {
+      font-size: 48px;
+      line-height: 53px;
+      font-weight: 400;
+      letter-spacing: -2px;
+      color: var(--ink-white);
+      max-width: 560px;
+    }
+
+    .intake__label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-white);
+      margin-bottom: 18px;
+    }
+
+    .intake__list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .intake__field {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 16px;
+      padding: 18px 20px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      background: transparent;
+      width: 100%;
+      text-align: left;
+    }
+
+    .intake__field svg {
+      width: 10px;
+      height: 10px;
+      color: var(--ink-white);
+      flex-shrink: 0;
+    }
+
+    .js-ready .intake__field {
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 400ms var(--ease-out-firm), transform 400ms var(--ease-out-firm);
+    }
+
+    .js-ready .how-band.is-visible .intake__field {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .js-ready .how-band.is-visible .intake__field:nth-child(1) { transition-delay: 0ms; }
+    .js-ready .how-band.is-visible .intake__field:nth-child(2) { transition-delay: 70ms; }
+    .js-ready .how-band.is-visible .intake__field:nth-child(3) { transition-delay: 140ms; }
+    .js-ready .how-band.is-visible .intake__field:nth-child(4) { transition-delay: 210ms; }
+    .js-ready .how-band.is-visible .intake__field:nth-child(5) { transition-delay: 280ms; }
+
+    .how__avatars {
+      margin-top: 40px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 24px;
+      overflow: hidden;
+      background-color: var(--chip-dark);
+      flex-shrink: 0;
+    }
+
+    .avatar--light {
+      background-color: var(--chip-light);
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .avatar--bw img {
+      filter: grayscale(100%);
+    }
+
+    /* 03 / What you get */
+    .deliverables-wrap {
+      margin-top: 64px;
+    }
+
+    .deliverables-card {
+      background-color: var(--bg-white);
+      color: var(--ink-dark);
+      border-radius: 32px;
+      padding: 64px;
+      min-height: 590px;
+    }
+
+    .deliverables__grid {
+      margin-top: 30px;
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .deliverables__blurb {
+      font-size: 14px;
+      line-height: 21px;
+      font-weight: 400;
+      color: var(--ink-muted);
+      max-width: 265px;
+    }
+
+    .deliverables__avatar {
+      margin-top: 26px;
+    }
+
+    .deliverables__tags {
+      margin-top: 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      line-height: 1.2;
+      font-weight: 400;
+      color: var(--ink-dark);
+      border: 1px solid var(--rule-mid);
+      border-radius: 24px;
+      padding: 7px 12px;
+    }
+
+    .deliverables__rule {
+      width: 100%;
+      height: 1px;
+      background-color: var(--rule-ad);
+      margin-bottom: 34px;
+      transform-origin: left;
+    }
+
+    .js-ready .deliverables__rule {
+      transform: scaleX(0);
+      transition: transform 600ms var(--ease-out-firm);
+    }
+
+    .js-ready .deliverables-card.is-visible .deliverables__rule {
+      transform: scaleX(1);
+    }
+
+    .ad-types {
+      display: flex;
+      flex-direction: column;
+      gap: 34px;
+    }
+
+    .ad-type {
+      display: flex;
+      align-items: flex-start;
+      gap: 30px;
+    }
+
+    .ad-type__icon {
+      width: 24px;
+      height: 24px;
+      color: var(--ink-dark);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .ad-type__name {
+      font-size: 20px;
+      line-height: 1.25;
+      font-weight: 400;
+      letter-spacing: -0.5px;
+      color: var(--ink-dark);
+    }
+
+    .ad-type__desc {
+      margin-top: 8px;
+      font-size: 14px;
+      line-height: 21px;
+      font-weight: 400;
+      color: var(--ink-muted);
+      max-width: 480px;
+    }
+
+    .js-ready .ad-type__icon,
+    .js-ready .ad-type__text {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 420ms var(--ease-out-firm), transform 420ms var(--ease-out-firm);
+    }
+
+    .js-ready .deliverables-card.is-visible .ad-type__icon,
+    .js-ready .deliverables-card.is-visible .ad-type__text {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .js-ready .deliverables-card.is-visible .ad-type:nth-child(1) .ad-type__icon { transition-delay: 260ms; }
+    .js-ready .deliverables-card.is-visible .ad-type:nth-child(1) .ad-type__text { transition-delay: 310ms; }
+    .js-ready .deliverables-card.is-visible .ad-type:nth-child(2) .ad-type__icon { transition-delay: 340ms; }
+    .js-ready .deliverables-card.is-visible .ad-type:nth-child(2) .ad-type__text { transition-delay: 390ms; }
+    .js-ready .deliverables-card.is-visible .ad-type:nth-child(3) .ad-type__icon { transition-delay: 420ms; }
+    .js-ready .deliverables-card.is-visible .ad-type:nth-child(3) .ad-type__text { transition-delay: 470ms; }
+    .js-ready .deliverables-card.is-visible .ad-type:nth-child(4) .ad-type__icon { transition-delay: 500ms; }
+    .js-ready .deliverables-card.is-visible .ad-type:nth-child(4) .ad-type__text { transition-delay: 550ms; }
+
+    /* 04 / Why work with us */
+    .benefits-wrap {
+      margin-top: 64px;
+    }
+
+    .benefits-card {
+      background-color: var(--bg-benefits);
+      border-radius: 32px;
+      padding: 64px;
+      min-height: 810px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .benefits__heading {
+      margin-top: 32px;
+      font-size: 28px;
+      line-height: 34px;
+      font-weight: 400;
+      letter-spacing: -0.7px;
+      color: var(--ink-white);
+      max-width: 660px;
+    }
+
+    .benefits__grid {
+      margin-top: 64px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      row-gap: 48px;
+      column-gap: 64px;
+    }
+
+    .benefit__rule {
+      width: 100%;
+      height: 1px;
+      background-color: var(--rule-benefit);
+      transform-origin: left;
+    }
+
+    .js-ready .benefit__rule {
+      transform: scaleX(0);
+      transition: transform 500ms var(--ease-out-firm);
+    }
+
+    .js-ready .benefits-card.is-visible .benefit:nth-child(odd) .benefit__rule {
+      transform: scaleX(1);
+      transition-delay: 0ms;
+    }
+
+    .js-ready .benefits-card.is-visible .benefit:nth-child(even) .benefit__rule {
+      transform: scaleX(1);
+      transition-delay: 120ms;
+    }
+
+    .benefit__title {
+      padding-top: 24px;
+      font-size: 26px;
+      line-height: 1.25;
+      font-weight: 400;
+      letter-spacing: -0.7px;
+      color: var(--ink-white);
+    }
+
+    .benefit__copy {
+      margin-top: 12px;
+      font-size: 14px;
+      line-height: 21px;
+      font-weight: 400;
+      color: var(--ink-muted);
+      max-width: 410px;
+    }
+
+    /* Testimonial */
+    .testimonial {
+      margin-top: auto;
+      padding-top: 72px;
+      max-width: 470px;
+    }
+
+    .testimonial__quote-mark {
+      display: block;
+      width: 35px;
+      height: 28px;
+      color: var(--accent);
+    }
+
+    .testimonial__quote-mark--open {
+      margin-bottom: 14px;
+    }
+
+    .testimonial__quote-mark--close {
+      margin-top: 16px;
+    }
+
+    .testimonial__text {
+      font-size: 16px;
+      line-height: 24px;
+      font-weight: 400;
+      color: var(--ink-white);
+    }
+
+    /* FAQ */
+    .faq {
+      background-color: var(--bg-white);
+      padding: 110px 24px 0;
+    }
+
+    .faq__heading {
+      font-size: 48px;
+      line-height: 55px;
+      font-weight: 400;
+      letter-spacing: -2px;
+      color: var(--ink-dark);
+      margin-bottom: 64px;
+    }
+
+    .faq__list {
+      border-top: 1px solid var(--rule-light);
+    }
+
+    .faq__item {
+      border-bottom: 1px solid var(--rule-light);
+    }
+
+    .faq__trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 30px 0;
+      text-align: left;
+      color: var(--ink-dark);
+    }
+
+    .faq__question {
+      font-size: 19px;
+      line-height: 1.3;
+      font-weight: 400;
+      letter-spacing: -0.5px;
+      color: var(--ink-dark);
+    }
+
+    .faq__plus {
+      font-size: 26px;
+      line-height: 1;
+      font-weight: 400;
+      color: var(--ink-dark);
+      flex-shrink: 0;
+      display: inline-block;
+      transition: transform 200ms ease-out;
+    }
+
+    .faq__item.is-open .faq__plus {
+      transform: rotate(45deg);
+    }
+
+    .faq__panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 240ms var(--ease-out-firm);
+    }
+
+    .faq__item.is-open .faq__panel {
+      grid-template-rows: 1fr;
+    }
+
+    .faq__panel-inner {
+      overflow: hidden;
+    }
+
+    .faq__answer {
+      padding-bottom: 28px;
+      font-size: 16px;
+      line-height: 24px;
+      color: var(--ink-muted);
+      max-width: 720px;
+    }
+
+    /* Closing call */
+    .closing {
+      background-color: var(--bg-white);
+      padding: 110px 32px 32px;
+    }
+
+    .closing__frame {
+      position: relative;
+      width: 100%;
+      min-height: 770px;
+      aspect-ratio: 1.85 / 1;
+      border-radius: 28px;
+      overflow: hidden;
+      background-color: var(--photo-closing-bg);
+    }
+
+    .closing__img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      transform: scale(1.05);
+      will-change: transform;
+    }
+
+    .closing__scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to top,
+        rgba(13, 11, 12, 0.45) 0%,
+        rgba(13, 11, 12, 0.14) 45%,
+        rgba(13, 11, 12, 0) 75%
+      );
+      pointer-events: none;
+    }
+
+    .closing__content {
+      position: absolute;
+      left: 60px;
+      bottom: 70px;
+    }
+
+    .closing__headline {
+      font-size: 100px;
+      line-height: 103px;
+      font-weight: 400;
+      letter-spacing: -5px;
+      color: var(--ink-white);
+    }
+
+    .js-ready .closing__headline .line-inner {
+      transform: translateY(105%);
+      transition: transform 500ms var(--ease-out-firm);
+    }
+
+    .js-ready .closing.is-visible .closing__headline .line-mask:nth-child(1) .line-inner {
+      transform: translateY(0);
+    }
+
+    .js-ready .closing.is-visible .closing__headline .line-mask:nth-child(2) .line-inner {
+      transform: translateY(0);
+      transition-delay: 100ms;
+    }
+
+    .closing__cta {
+      margin-top: 14px;
+    }
+
+    /* Footer */
+    .footer {
+      background-color: var(--bg-dark);
+      color: var(--ink-white);
+      padding: 64px 48px 32px;
+      min-height: 390px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .footer__top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .footer__wordmark {
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+      color: var(--ink-white);
+    }
+
+    .footer__contacts {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer__contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      transition: color 150ms ease;
+    }
+
+    .footer__contact-link:hover {
+      color: var(--ink-white);
+    }
+
+    .footer__contact-link svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .footer__rule {
+      width: 100%;
+      height: 1px;
+      background-color: var(--rule-mid);
+      margin-top: 66px;
+    }
+
+    .footer__mid {
+      margin-top: 34px;
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr;
+      gap: 40px;
+      align-items: end;
+    }
+
+    .footer__socials {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .social-disc {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background-color: var(--social-disc);
+      color: var(--social-glyph);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 150ms ease;
+    }
+
+    .social-disc:hover,
+    .social-disc:focus-visible {
+      color: var(--ink-white);
+    }
+
+    .social-disc svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .footer__nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    .footer__nav a {
+      font-size: 16px;
+      font-weight: 400;
+      color: var(--ink-white);
+    }
+
+    .footer__legal {
+      margin-top: 28px;
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      font-size: 10px;
+      color: var(--ink-muted);
+    }
+
+    .footer__legal a {
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 1100px) {
+      .hero__frame {
+        min-height: 520px;
+      }
+
+      .closing__frame {
+        min-height: 620px;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .container {
+        max-width: calc(100% - 0px);
+      }
+
+      .nav {
+        padding: 12px 22px;
+      }
+
+      .nav__inner {
+        flex-wrap: wrap;
+        row-gap: 12px;
+      }
+
+      .nav__links {
+        order: 3;
+        width: 100%;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+
+      .nav__link {
+        font-size: 12px;
+      }
+
+      .hero {
+        padding-top: 32px;
+      }
+
+      .hero__promise-wrap {
+        padding: 0 22px;
+      }
+
+      .hero__media-wrap {
+        padding: 28px 16px 36px;
+      }
+
+      .hero__frame {
+        min-height: 420px;
+        aspect-ratio: auto;
+        border-radius: 20px;
+      }
+
+      .hero__headline {
+        left: 24px;
+        right: 24px;
+        bottom: 28px;
+        font-size: 42px;
+        line-height: 44px;
+        letter-spacing: -2px;
+      }
+
+      .dark-chapter {
+        padding-top: 72px;
+        padding-bottom: 84px;
+      }
+
+      .section-pad {
+        padding-left: 22px;
+        padding-right: 22px;
+      }
+
+      .pilot__statement,
+      .how__heading,
+      .faq__heading {
+        font-size: 34px;
+        line-height: 39px;
+        letter-spacing: -1.4px;
+      }
+
+      .price-card {
+        padding: 40px 26px;
+        min-height: auto;
+      }
+
+      .price-card__amount {
+        margin-top: 64px;
+        font-size: 112px;
+        line-height: 112px;
+        letter-spacing: -6px;
+      }
+
+      .js-ready .price-card__amount {
+        letter-spacing: -3px;
+      }
+
+      .js-ready .price-card.is-visible .price-card__amount {
+        letter-spacing: -6px;
+      }
+
+      .price-card__checklist {
+        margin-top: 56px;
+      }
+
+      .how-band {
+        padding: 64px 22px;
+      }
+
+      .how__grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .deliverables-card {
+        padding: 36px 26px;
+        min-height: auto;
+      }
+
+      .deliverables__grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .benefits-card {
+        padding: 36px 26px;
+        min-height: auto;
+      }
+
+      .benefits__grid {
+        grid-template-columns: 1fr;
+        row-gap: 36px;
+      }
+
+      .faq {
+        padding: 72px 22px 0;
+      }
+
+      .faq__question {
+        font-size: 16px;
+      }
+
+      .closing {
+        padding: 72px 16px 24px;
+      }
+
+      .closing__frame {
+        min-height: 520px;
+        aspect-ratio: auto;
+        border-radius: 20px;
+      }
+
+      .closing__content {
+        left: 24px;
+        right: 24px;
+        bottom: 32px;
+      }
+
+      .closing__headline {
+        font-size: 58px;
+        line-height: 60px;
+        letter-spacing: -2.5px;
+      }
+
+      .footer {
+        padding: 48px 22px 28px;
+        min-height: auto;
+      }
+
+      .footer__top {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer__mid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        align-items: start;
+      }
+
+      .footer__nav {
+        justify-content: flex-start;
+      }
+
+      .footer__legal {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+    }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .js-ready .hero__img {
+        clip-path: none;
+        transform: none;
+        opacity: 0;
+        transition: opacity 300ms ease;
+      }
+
+      .js-ready.hero-loaded .hero__img {
+        opacity: 1;
+      }
+
+      .js-ready .hero__headline .line-inner,
+      .js-ready .price-card,
+      .js-ready .intake__field,
+      .js-ready .deliverables__rule,
+      .js-ready .ad-type__icon,
+      .js-ready .ad-type__text,
+      .js-ready .benefit__rule {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+
+      .js-ready .price-card__amount {
+        letter-spacing: -11px !important;
+        transition: none !important;
+      }
+
+      .closing__img {
+        transform: none !important;
+      }
+
+      .js-ready .closing__headline .line-inner {
+        transform: none;
+        opacity: 0;
+        transition: opacity 300ms ease;
+      }
+
+      .js-ready .closing.is-visible .closing__headline .line-inner {
+        opacity: 1;
+      }
+    }
+  </style>
 </head>
 <body>
-  <div class="shader" aria-hidden="true"></div>
-  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
-  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header" id="siteHeader">
-    <div class="container header-wrap">
-      <a class="wordmark" href="https://quellcontent.com/">QUELL&nbsp;CONTENT</a>
-      <nav class="primary-nav" aria-label="Primary">
-        <a href="#format">The format</a>
-        <a href="#included">What's included</a>
-        <a href="#how">How it works</a>
-        <a class="nav-cta" href="#start">Start a Pilot Pack</a>
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="https://quellcontent.com/" class="nav__wordmark">Quell Content</a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#pilot-pack" class="nav__link">The Pilot Pack</a>
+        <a href="#how-it-works" class="nav__link">How it works</a>
+        <a href="#why-us" class="nav__link">Why us</a>
+        <a href="#faq" class="nav__link">FAQ</a>
       </nav>
+      <a href="#request" class="btn-yellow btn-yellow--sm">Request the $950 Pilot Pack</a>
     </div>
   </header>
 
-  <main id="main">
-    <section class="hero panel" id="top">
-      <video class="hero-video" src="../assets/hero-showreel.mp4" poster="../assets/hero-showreel-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
-      <div class="hero-shade" aria-hidden="true"></div>
-      <div class="container hero-inner">
-        <p class="eyebrow reveal">Quell Content — Faceless product-story ads</p>
-        <h1 class="reveal">Three product ads.<br>Two hooks each.<br><span class="accent">One flat price.</span></h1>
-        <p class="hero-sub reveal">The Pilot Pack is a fixed-scope starter package: three ready-to-run vertical ads built around your product, each delivered in two hook variants so you can test what stops the scroll. No on-camera talent, no shoot day, no open-ended creative bill.</p>
-        <p class="price-line reveal"><span class="price">$950</span> <span class="price-note">flat — invoiced via Stripe, paid before production begins</span></p>
-        <p class="hero-cta reveal"><a class="button" href="#start">Start a Pilot Pack</a> <a class="button ghost" href="#format">Watch the format</a></p>
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__promise-wrap">
+        <div class="container">
+          <p class="hero__promise">Our UGC and ads studio for founders and e-commerce brands.</p>
+        </div>
       </div>
-      <p class="scroll-hint" aria-hidden="true">Scroll</p>
+
+      <div class="hero__media-wrap">
+        <div class="hero__frame">
+          <img
+            class="hero__img"
+            data-img="0"
+            src="assets/img-0.jpg"
+            alt="Smiling dark-haired woman in large dark sunglasses, a cream ribbed knit sweater and a fine gold chain against a soft warm beige interior"
+            width="1376"
+            height="610"
+          >
+          <div class="hero__scrim" aria-hidden="true"></div>
+          <h1 class="hero__headline">
+            <span class="line-mask"><span class="line-inner">Premium UGC and ads</span></span>
+            <span class="line-mask"><span class="line-inner">content made simple.</span></span>
+          </h1>
+        </div>
+      </div>
     </section>
 
-    <div class="band" aria-hidden="true">
-      <div class="band-track">
-        <span>3 ads</span><i>·</i><span>2 hooks each</span><i>·</i><span>6 finished files</span><i>·</i><span>$950 flat</span><i>·</i><span>5 business days</span><i>·</i>
-        <span>3 ads</span><i>·</i><span>2 hooks each</span><i>·</i><span>6 finished files</span><i>·</i><span>$950 flat</span><i>·</i><span>5 business days</span><i>·</i>
-      </div>
+    <!-- Dark Chapter -->
+    <div class="dark-chapter">
+
+      <!-- 01 / The Pilot Pack -->
+      <section id="pilot-pack" class="section-pad">
+        <div class="container">
+          <div class="num-row">
+            <span>01</span>
+            <span>/ The Pilot Pack</span>
+          </div>
+          <h2 class="pilot__statement">Three high-converting ads<br>for a flat $950.</h2>
+          <p class="pilot__intro">Perfect for testing creative, launching a product, or scaling paid ads.</p>
+
+          <!-- Price Card -->
+          <div class="price-card" data-reveal>
+            <h3 class="price-card__title">The Pilot Pack</h3>
+            <div class="price-card__amount">$950</div>
+            <p class="price-card__per">Per project</p>
+            <div class="price-card__rule" aria-hidden="true"></div>
+            <a href="#request" class="btn-yellow price-card__cta">Request the $950 Pilot Pack</a>
+            <ul class="price-card__checklist">
+              <li>( 3x finished ads, ready to run</li>
+              <li>( 3x distinct concepts, not variations</li>
+              <li>( Paid-ad usage rights included</li>
+              <li>( Delivered in 5 business days</li>
+              <li>( 1 round of revisions per ad</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 / How it works -->
+      <section id="how-it-works" class="how-band" data-reveal>
+        <div class="container">
+          <div class="num-row">
+            <span>02</span>
+            <span>/ How it works</span>
+          </div>
+
+          <div class="how__grid">
+            <h2 class="how__heading">We keep things simple, fast,<br>and fully handled for you.</h2>
+
+            <div class="intake">
+              <p class="intake__label">What we need from you</p>
+              <div class="intake__list">
+                <div class="intake__field">
+                  <span>Product or link</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </div>
+                <div class="intake__field">
+                  <span>Goal or angle</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </div>
+                <div class="intake__field">
+                  <span>Target audience</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </div>
+                <div class="intake__field">
+                  <span>Brand voice or vibe</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </div>
+                <div class="intake__field">
+                  <span>Any must-includes</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="how__avatars">
+            <div class="avatar">
+              <img data-img="1" src="assets/img-2.jpg" alt="Creator portrait, dark-haired woman in black" width="38" height="38">
+            </div>
+            <div class="avatar">
+              <img data-img="1" src="assets/img-3.jpg" alt="Creator portrait, dark-haired man in black" width="38" height="38">
+            </div>
+            <div class="avatar">
+              <img data-img="1" src="assets/img-4.jpg" alt="Creator portrait, long-haired brunette" width="38" height="38">
+            </div>
+            <div class="avatar">
+              <img data-img="1" src="assets/img-5.jpg" alt="Creator portrait, dark-haired man" width="38" height="38">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 / What you get -->
+      <section class="section-pad deliverables-wrap">
+        <div class="container">
+          <div class="deliverables-card" data-reveal>
+            <div class="num-row num-row--dark">
+              <span>03</span>
+              <span>/ What you get</span>
+            </div>
+
+            <div class="deliverables__grid">
+              <div>
+                <p class="deliverables__blurb">One flat fee gets you three high-performing assets, each built for a different stage of the funnel.</p>
+                <div class="avatar avatar--light avatar--bw deliverables__avatar">
+                  <img data-img="1" src="assets/img-6.jpg" alt="Black and white creator portrait" width="38" height="38">
+                </div>
+                <div class="deliverables__tags">
+                  <span class="tag">TikTok-style ads</span>
+                  <span class="tag">Three distinct concepts</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="deliverables__rule" aria-hidden="true"></div>
+                <div class="ad-types">
+                  <div class="ad-type">
+                    <svg class="ad-type__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="6" y="2" width="12" height="20" rx="2.5"></rect>
+                      <line x1="10" y1="18.5" x2="14" y2="18.5"></line>
+                    </svg>
+                    <div class="ad-type__text">
+                      <h3 class="ad-type__name">Scroll-Stopping UGC Video</h3>
+                      <p class="ad-type__desc">Short-form video built to stop the feed and drive clicks.</p>
+                    </div>
+                  </div>
+
+                  <div class="ad-type">
+                    <svg class="ad-type__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="5" y="2.5" width="14" height="19" rx="2.5"></rect>
+                      <polygon points="10 8.5 16 12 10 15.5 10 8.5"></polygon>
+                    </svg>
+                    <div class="ad-type__text">
+                      <h3 class="ad-type__name">High-Converting Paid Ads</h3>
+                      <p class="ad-type__desc">Full ad creatives designed to hook, hold, and convert.</p>
+                    </div>
+                  </div>
+
+                  <div class="ad-type">
+                    <svg class="ad-type__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="3" width="18" height="18" rx="2.5"></rect>
+                      <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                      <polyline points="21 15 16 10 5 21"></polyline>
+                    </svg>
+                    <div class="ad-type__text">
+                      <h3 class="ad-type__name">Concepts, Not Cuts</h3>
+                      <p class="ad-type__desc">Three different reasons to buy, so you can test which one converts.</p>
+                    </div>
+                  </div>
+
+                  <div class="ad-type">
+                    <svg class="ad-type__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M4 7h3l2-2.5h6L17 7h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z"></path>
+                      <circle cx="12" cy="13" r="3.5"></circle>
+                    </svg>
+                    <div class="ad-type__text">
+                      <h3 class="ad-type__name">Reusable Brand Assets</h3>
+                      <p class="ad-type__desc">Content you can repurpose across campaigns and channels.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 / Why work with us -->
+      <section id="why-us" class="section-pad benefits-wrap">
+        <div class="container">
+          <div class="benefits-card" data-reveal>
+            <div class="num-row">
+              <span>04</span>
+              <span>/ Why work with us</span>
+            </div>
+
+            <h2 class="benefits__heading">Most agencies overpromise and underdeliver.<br>We focus on speed, clarity, and results.</h2>
+
+            <div class="benefits__grid">
+              <div class="benefit">
+                <div class="benefit__rule" aria-hidden="true"></div>
+                <h3 class="benefit__title">Fast Turnaround</h3>
+                <p class="benefit__copy">Your three finished ads land in five business days, keeping your campaign on schedule without sacrificing quality.</p>
+              </div>
+
+              <div class="benefit">
+                <div class="benefit__rule" aria-hidden="true"></div>
+                <h3 class="benefit__title">Clear Process</h3>
+                <p class="benefit__copy">No endless emails or unclear timelines. You'll know exactly what's happening, when, and what to expect at every step.</p>
+              </div>
+
+              <div class="benefit">
+                <div class="benefit__rule" aria-hidden="true"></div>
+                <h3 class="benefit__title">Built for Conversion</h3>
+                <p class="benefit__copy">Every piece of content is crafted with your audience and goals in mind. We focus on hooks, storytelling, and visuals that drive engagement, not just aesthetics.</p>
+              </div>
+
+              <div class="benefit">
+                <div class="benefit__rule" aria-hidden="true"></div>
+                <h3 class="benefit__title">Flat, Transparent Pricing</h3>
+                <p class="benefit__copy">No hidden costs or surprise invoices. You approve the final quote upfront, and that's it. Simple, predictable, and stress-free.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
     </div>
 
-    <section class="section panel" id="format">
+    <!-- FAQ -->
+    <section id="faq" class="faq">
       <div class="container">
-        <p class="section-label reveal">01 — The format</p>
-        <h2 class="reveal">This is what a Pilot Pack looks like</h2>
-        <div class="reel">
-          <figure class="frame reveal">
-            <mux-player playback-id="cNInEg9zNjnlfHGBDJ9fyockensE01m9PqVgujqhgHgs" poster="assets/chopbox.jpg" autoplay="muted" loop preload="metadata" aria-label="Sample ad: ChopBox Pro kitchen chopper"></mux-player>
-            <figcaption>ChopBox Pro — Kitchen hardware</figcaption>
-          </figure>
-          <figure class="frame reveal">
-            <mux-player playback-id="y89lEuqWXwqGxqM4hxPKn3N01HmItVD20031LvrUbZ7N00" poster="assets/velva.jpg" autoplay="muted" loop preload="metadata" aria-label="Sample ad: VELVA overnight peel mask"></mux-player>
-            <figcaption>VELVA — Skincare</figcaption>
-          </figure>
-          <figure class="frame reveal">
-            <mux-player playback-id="u00YfMQNUmNK5FYq9BuN7QKm01eXVQuj701VQAvM901eB4s" poster="assets/lumo.jpg" autoplay="muted" loop preload="metadata" aria-label="Sample ad: LUMO sparkling drink"></mux-player>
-            <figcaption>LUMO — Sparkling drink</figcaption>
-          </figure>
-          <figure class="frame frame-empty reveal">
-            <p class="empty-copy">Your product<br>here</p>
-            <figcaption>Smart-home · Tools · Hardware</figcaption>
-          </figure>
+        <h2 class="faq__heading">Questions? We've got<br>answers.</h2>
+
+        <div class="faq__list">
+          <div class="faq__item">
+            <button type="button" class="faq__trigger" aria-expanded="false">
+              <span class="faq__question">How fast will I receive my content?</span>
+              <span class="faq__plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__panel">
+              <div class="faq__panel-inner">
+                <p class="faq__answer">Five business days from the moment we have your product (or clear photos and a product link) and your completed intake in hand. We reply within one business day to confirm everything.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button type="button" class="faq__trigger" aria-expanded="false">
+              <span class="faq__question">What platforms is the content optimized for?</span>
+              <span class="faq__plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__panel">
+              <div class="faq__panel-inner">
+                <p class="faq__answer">Every ad is delivered ready to run on Meta (Instagram and Facebook), TikTok, and YouTube Shorts, with paid-ad usage rights included and no time limit.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button type="button" class="faq__trigger" aria-expanded="false">
+              <span class="faq__question">Can I request revisions?</span>
+              <span class="faq__plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__panel">
+              <div class="faq__panel-inner">
+                <p class="faq__answer">Yes. One round of revisions per ad is included in the $950 flat fee, covering pacing, captions, hook adjustments, or CTA tweaks.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button type="button" class="faq__trigger" aria-expanded="false">
+              <span class="faq__question">How do I get started?</span>
+              <span class="faq__plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__panel">
+              <div class="faq__panel-inner">
+                <p class="faq__answer">Request the $950 Pilot Pack, answer our short intake, and ship us your product—or send clear photos and a product link instead. We reply within one business day and no call is required.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button type="button" class="faq__trigger" aria-expanded="false">
+              <span class="faq__question">What if I'm not satisfied with the final product?</span>
+              <span class="faq__plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq__panel">
+              <div class="faq__panel-inner">
+                <p class="faq__answer">Each Pilot Pack includes three distinct concepts—three different reasons to buy, not cuts of one idea—plus a revision round per ad so every deliverable lands on brief.</p>
+              </div>
+            </div>
+          </div>
         </div>
-        <p class="section-note reveal">Pieces shown are sample work — the same format, made for demonstration products. Your pack is built around yours.</p>
       </div>
     </section>
 
-    <section class="section panel" id="included">
-      <div class="container">
-        <p class="section-label reveal">02 — The package</p>
-        <h2 class="reveal">What's included</h2>
-        <ol class="shotlist">
-          <li class="reveal"><span class="shot-num">01</span><p><strong>3 ready-to-run vertical ads</strong>, 15–30 seconds each</p></li>
-          <li class="reveal"><span class="shot-num">02</span><p><strong>2 hook variants of every ad</strong> — 6 finished files in total</p></li>
-          <li class="reveal"><span class="shot-num">03</span><p><strong>Concept and script</strong> written for your product</p></li>
-          <li class="reveal"><span class="shot-num">04</span><p><strong>Voiceover included</strong></p></li>
-          <li class="reveal"><span class="shot-num">05</span><p><strong>Platform-ready vertical exports</strong> (1080×1920) for TikTok, Reels, and Shorts</p></li>
-          <li class="reveal"><span class="shot-num">06</span><p><strong>1 revision round</strong></p></li>
-          <li class="reveal"><span class="shot-num">07</span><p><strong>Delivered in 5 business days</strong> from completed intake</p></li>
-        </ol>
-        <p class="section-note reveal">Built for physical products — prosumer hardware, smart-home, kitchen, and consumer goods.</p>
-      </div>
-    </section>
-
-    <section class="section panel" id="how">
-      <div class="container">
-        <p class="section-label reveal">03 — The process</p>
-        <h2 class="reveal">How it works</h2>
-        <div class="board">
-          <article class="shot reveal">
-            <p class="shot-tag">Shot 1</p>
-            <h3>Send us the product</h3>
-            <p>Photos, your product page, and what it does. That's the intake — we write back with anything else we need.</p>
-          </article>
-          <article class="shot reveal">
-            <p class="shot-tag">Shot 2</p>
-            <h3>We confirm your slot first</h3>
-            <p>Production is scheduled before any money moves. We confirm your start date, and only then send the Stripe invoice — $950 flat.</p>
-          </article>
-          <article class="shot reveal">
-            <p class="shot-tag">Shot 3</p>
-            <h3>Files in five business days</h3>
-            <p>You receive the six finished files five business days from completed intake, with one revision round included.</p>
-          </article>
+    <!-- Closing Call -->
+    <section class="closing" id="request" data-reveal>
+      <div class="closing__frame">
+        <img
+          class="closing__img"
+          data-img="2"
+          src="assets/img-1.jpg"
+          alt="Smiling dark-haired woman in a black strapless top with a gold chain and fine bracelet against a warm beige wall in soft natural light"
+          width="1376"
+          height="770"
+        >
+        <div class="closing__scrim" aria-hidden="true"></div>
+        <div class="closing__content">
+          <h2 class="closing__headline">
+            <span class="line-mask"><span class="line-inner">Ready when</span></span>
+            <span class="line-mask"><span class="line-inner">you are.</span></span>
+          </h2>
+          <a href="mailto:quote@quellcontent.com?subject=Pilot%20Pack" class="btn-yellow closing__cta" data-lead>Request the $950 Pilot Pack</a>
         </div>
-      </div>
-    </section>
-
-    <section class="section panel start-panel" id="start">
-      <div class="container">
-        <p class="section-label reveal">04 — Start</p>
-        <h2 class="reveal">Start a Pilot Pack</h2>
-        <p class="start-copy reveal">Message us with your product and we'll confirm the next available start date.</p>
-        <p class="hero-cta reveal">
-          <a class="button" href="https://x.com/quellcontent">DM us on X</a>
-          <a class="button ghost" href="mailto:quote@quellcontent.com?subject=Pilot%20Pack">quote@quellcontent.com</a>
-        </p>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-wrap">
-      <span class="wordmark small">QUELL&nbsp;CONTENT</span>
-      <span class="footer-note">Faceless product-story ads · <a href="mailto:quote@quellcontent.com">quote@quellcontent.com</a></span>
+  <!-- Footer -->
+  <footer class="footer">
+    <div>
+      <div class="footer__top">
+        <a href="https://quellcontent.com/" class="footer__wordmark">Quell Content</a>
+        <div class="footer__contacts">
+          <a href="mailto:hello@quellcontent.com" class="footer__contact-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <polyline points="3 7 12 13 21 7"></polyline>
+            </svg>
+            <span>Email us</span>
+          </a>
+          <a href="https://calendly.com/samwatts/20-minute-intro-call" class="footer__contact-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            <span>Schedule a call</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__rule" aria-hidden="true"></div>
+
+      <div class="footer__mid">
+        <div class="footer__socials">
+          <a href="#" class="social-disc" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="#" class="social-disc" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="17.5" cy="6.5" r="0.5"></circle>
+            </svg>
+          </a>
+          <a href="#" class="social-disc" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="5" width="20" height="14" rx="4"></rect>
+              <polygon points="10 9 15 12 10 15 10 9"></polygon>
+            </svg>
+          </a>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer">
+          <a href="#pilot-pack">The Pilot Pack</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#why-us">Why us</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <a href="#request" class="btn-yellow btn-yellow--full">Request the $950 Pilot Pack</a>
+      </div>
+    </div>
+
+    <div class="footer__legal">
+      <span>© 2026 Quell Content. All rights reserved.</span>
+      <a href="#">Terms &amp; Conditions</a>
     </div>
   </footer>
 
   <script>
     (function () {
-      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const root = document.documentElement;
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-      // Scroll-reveal
-      var items = document.querySelectorAll('.reveal');
-      if (reduce || !('IntersectionObserver' in window)) {
-        items.forEach(function (el) { el.classList.add('in'); });
-      } else {
-        var io = new IntersectionObserver(function (entries) {
-          entries.forEach(function (e) {
-            if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-          });
-        }, { threshold: 0.15 });
-        items.forEach(function (el) { io.observe(el); });
-      }
+      root.classList.add('js-ready');
 
-      // Scroll progress + shader drift
-      var bar = document.getElementById('progressBar');
-      var root = document.documentElement;
-      var ticking = false;
-      function onScroll() {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(function () {
-          var max = root.scrollHeight - window.innerHeight;
-          var p = max > 0 ? (window.scrollY / max) : 0;
-          if (bar) bar.style.transform = 'scaleX(' + p + ')';
-          root.style.setProperty('--scroll', p.toFixed(4));
-          ticking = false;
+      // Hero load animation
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          root.classList.add('hero-loaded');
         });
+      });
+
+      // Scroll reveals
+      const revealEls = document.querySelectorAll('[data-reveal]');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.14, rootMargin: '0px 0px -40px 0px' }
+        );
+        revealEls.forEach((el) => observer.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('is-visible'));
       }
-      window.addEventListener('scroll', onScroll, { passive: true });
-      onScroll();
+
+      // Closing portrait scroll-linked scale (1.05 -> 1.00)
+      if (!reducedMotion) {
+        const closingFrame = document.querySelector('.closing__frame');
+        const closingImg = document.querySelector('.closing__img');
+
+        if (closingFrame && closingImg) {
+          let ticking = false;
+          const updateClosingScale = () => {
+            ticking = false;
+            const rect = closingFrame.getBoundingClientRect();
+            const vh = window.innerHeight || 1;
+            const total = vh + rect.height;
+            const progress = Math.min(Math.max((vh - rect.top) / total, 0), 1);
+            const scale = 1.05 - progress * 0.05;
+            closingImg.style.transform = `scale(${scale.toFixed(4)})`;
+          };
+
+          const onScroll = () => {
+            if (!ticking) {
+              ticking = true;
+              requestAnimationFrame(updateClosingScale);
+            }
+          };
+
+          window.addEventListener('scroll', onScroll, { passive: true });
+          window.addEventListener('resize', onScroll, { passive: true });
+          updateClosingScale();
+        }
+      }
+
+      // FAQ accordion
+      document.querySelectorAll('.faq__trigger').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const item = trigger.closest('.faq__item');
+          const isOpen = item.classList.toggle('is-open');
+          trigger.setAttribute('aria-expanded', String(isOpen));
+        });
+      });
     })();
   </script>
-<script async src="https://api.joinvinci.ai/v1/loader.js" data-agent-id="d09d66ac-4a65-448b-ab27-0d4b3b936edc" data-agent-key="vinci_pk_BVvlPD_Pwd2Z94adykGbU8q00wsLdqS4VWNtMSFXTHE"></script>
-<!-- X Pilot Pack Lead event: fires when a visitor clicks the quote contact link -->
-<script>
-document.addEventListener('click', function (e) {
-  var a = e.target.closest('a[href^="mailto:quote@quellcontent.com"]');
-  if (a && window.twq) { twq('event', 'tw-rj8gh-rlgng', {}); }
-});
-</script>
+  <script>
+    // X "Pilot Pack Lead" event — fires on the mailto CTA click (same as the current page)
+    document.querySelectorAll('[data-lead]').forEach(function (el) {
+      el.addEventListener('click', function () {
+        if (window.twq) { twq('event', 'tw-rj8gh-rlgng', {}); }
+      });
+    });
+  </script>
 </body>
 </html>
