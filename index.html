@@ -42,9 +42,9 @@ twq('config','rj8gh');
     <nav class="nav__links" aria-label="Sections">
       <a href="#work">Work</a>
       <a href="#services">Services</a>
-      <a href="#how">Start to finished</a>
+      <a href="#how">How it works</a>
     </nav>
-    <a class="btn btn--secondary" href="mailto:quote@quellcontent.com?subject=Quote%20request">Email for a quote</a>
+    <a class="btn btn--secondary" href="#contact">Email for a quote</a>
   </div>
 </header>
 
@@ -61,7 +61,7 @@ twq('config','rj8gh');
         <h1>If it lives online, we make it.</h1>
         <p class="lead">Content for brands, creators and businesses, delivered on schedule.</p>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="mailto:quote@quellcontent.com?subject=Quote%20request">Email for a quote</a>
+          <a class="btn btn--primary" href="#contact">Email for a quote</a>
           <a class="btn btn--secondary" href="#work">See the work</a>
         </div>
       </div>
@@ -69,6 +69,23 @@ twq('config','rj8gh');
     <div class="hero__tools">
       <p class="hero__caption">Showreel, UGC spots, Nov 2026</p>
       <button class="btn hero__pause" type="button" data-loop-toggle>Pause</button>
+    </div>
+  </section>
+
+  <section class="band" id="pilot">
+    <div class="container">
+      <div class="cols offer">
+        <div class="offer__fig">
+          <p class="fig">$950 <span class="fig__unit">flat</span></p>
+        </div>
+        <div class="offer__body">
+          <h2>The Pilot Pack</h2>
+          <p class="lead">Three finished ads at one flat price, delivered in five business days.</p>
+          <div class="offer__actions">
+            <a class="btn btn--primary" href="#contact">Start with the Pilot Pack</a>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -150,58 +167,71 @@ twq('config','rj8gh');
         <h2>Samples</h2>
         <p class="lead">Sample pieces across the formats Quell Content makes. Each one opens as the finished video.</p>
       </div>
-      <div class="index">
-        <a class="row" href="https://quellcontent.com/assets/work/ember-oak-brand-film.mp4" aria-label="Watch the coffee roasters brand film">
-          <span class="row__main"><span class="row__name">Coffee roasters</span><span class="row__kind">30-second brand film</span></span>
-          <figure class="row__thumb" data-slot="work-ember-oak" data-alt="A still from the coffee roasters brand film"><img src="https://quellcontent.com/assets/work/ember-oak-brand-film.jpg" alt="" width="720" height="1280" loading="lazy"></figure>
+      <div class="grid">
+        <a class="card" href="https://quellcontent.com/assets/work/ember-oak-brand-film.mp4" aria-label="Watch the coffee roasters brand film">
+          <figure class="card__thumb" data-slot="work-ember-oak" data-alt="A still from the coffee roasters brand film"><img src="https://quellcontent.com/assets/work/ember-oak-brand-film.jpg" alt="" width="720" height="1280" loading="lazy"><span class="card__play" data-keep aria-hidden="true"><span class="card__tri"></span></span></figure>
+          <span class="card__name">Coffee roasters</span>
+          <span class="card__kind">30-second brand film</span>
         </a>
-        <a class="row" href="https://quellcontent.com/assets/work/soda.mp4" aria-label="Watch the soda product video">
-          <span class="row__main"><span class="row__name">Soda</span><span class="row__kind">Product video</span></span>
-          <figure class="row__thumb" data-slot="work-soda" data-alt="A still from the soda product video"><img src="https://quellcontent.com/assets/work/soda.jpg" alt="" width="720" height="1280" loading="lazy"></figure>
+        <a class="card" href="https://quellcontent.com/assets/work/soda.mp4" aria-label="Watch the soda product video">
+          <figure class="card__thumb" data-slot="work-soda" data-alt="A still from the soda product video"><img src="https://quellcontent.com/assets/work/soda.jpg" alt="" width="720" height="1280" loading="lazy"><span class="card__play" data-keep aria-hidden="true"><span class="card__tri"></span></span></figure>
+          <span class="card__name">Soda</span>
+          <span class="card__kind">Product video</span>
         </a>
-        <a class="row" href="https://quellcontent.com/assets/work/burger.mp4" aria-label="Watch the burgers food video">
-          <span class="row__main"><span class="row__name">Burgers</span><span class="row__kind">Food video</span></span>
-          <figure class="row__thumb" data-slot="work-burger" data-alt="A still from the burgers food video"><img src="https://quellcontent.com/assets/work/burger.jpg" alt="" width="720" height="1280" loading="lazy"></figure>
+        <a class="card" href="https://quellcontent.com/assets/work/burger.mp4" aria-label="Watch the burgers food video">
+          <figure class="card__thumb" data-slot="work-burger" data-alt="A still from the burgers food video"><img src="https://quellcontent.com/assets/work/burger.jpg" alt="" width="720" height="1280" loading="lazy"><span class="card__play" data-keep aria-hidden="true"><span class="card__tri"></span></span></figure>
+          <span class="card__name">Burgers</span>
+          <span class="card__kind">Food video</span>
         </a>
-        <a class="row" href="https://quellcontent.com/assets/work/skincare.mp4" aria-label="Watch the skincare product video">
-          <span class="row__main"><span class="row__name">Skincare</span><span class="row__kind">Product video</span></span>
-          <figure class="row__thumb" data-slot="work-skincare" data-alt="A still from the skincare product video"><img src="https://quellcontent.com/assets/work/skincare.jpg" alt="" width="720" height="1280" loading="lazy"></figure>
+        <a class="card" href="https://quellcontent.com/assets/work/skincare.mp4" aria-label="Watch the skincare product video">
+          <figure class="card__thumb" data-slot="work-skincare" data-alt="A still from the skincare product video"><img src="https://quellcontent.com/assets/work/skincare.jpg" alt="" width="720" height="1280" loading="lazy"><span class="card__play" data-keep aria-hidden="true"><span class="card__tri"></span></span></figure>
+          <span class="card__name">Skincare</span>
+          <span class="card__kind">Product video</span>
         </a>
-        <a class="row" href="https://quellcontent.com/assets/work/perfume.mp4" aria-label="Watch the fragrance product video">
-          <span class="row__main"><span class="row__name">Fragrance</span><span class="row__kind">Product video</span></span>
-          <figure class="row__thumb" data-slot="work-perfume" data-alt="A still from the fragrance product video"><img src="https://quellcontent.com/assets/work/perfume.jpg" alt="" width="720" height="1280" loading="lazy"></figure>
+        <a class="card" href="https://quellcontent.com/assets/work/perfume.mp4" aria-label="Watch the fragrance product video">
+          <figure class="card__thumb" data-slot="work-perfume" data-alt="A still from the fragrance product video"><img src="https://quellcontent.com/assets/work/perfume.jpg" alt="" width="720" height="1280" loading="lazy"><span class="card__play" data-keep aria-hidden="true"><span class="card__tri"></span></span></figure>
+          <span class="card__name">Fragrance</span>
+          <span class="card__kind">Product video</span>
         </a>
-        <a class="row" href="https://quellcontent.com/assets/work/sunglasses.mp4" aria-label="Watch the sunglasses product video">
-          <span class="row__main"><span class="row__name">Sunglasses</span><span class="row__kind">Product video</span></span>
-          <figure class="row__thumb" data-slot="work-sunglasses" data-alt="A still from the sunglasses product video"><img src="https://quellcontent.com/assets/work/sunglasses.jpg" alt="" width="720" height="1280" loading="lazy"></figure>
+        <a class="card" href="https://quellcontent.com/assets/work/sunglasses.mp4" aria-label="Watch the sunglasses product video">
+          <figure class="card__thumb" data-slot="work-sunglasses" data-alt="A still from the sunglasses product video"><img src="https://quellcontent.com/assets/work/sunglasses.jpg" alt="" width="720" height="1280" loading="lazy"><span class="card__play" data-keep aria-hidden="true"><span class="card__tri"></span></span></figure>
+          <span class="card__name">Sunglasses</span>
+          <span class="card__kind">Product video</span>
         </a>
-        <a class="row" href="https://quellcontent.com/assets/work/tote.mp4" aria-label="Watch the tote bag product video">
-          <span class="row__main"><span class="row__name">Tote bag</span><span class="row__kind">Product video</span></span>
-          <figure class="row__thumb" data-slot="work-tote" data-alt="A still from the tote bag product video"><img src="https://quellcontent.com/assets/work/tote.jpg" alt="" width="720" height="1080" loading="lazy"></figure>
+        <a class="card" href="https://quellcontent.com/assets/work/tote.mp4" aria-label="Watch the tote bag product video">
+          <figure class="card__thumb" data-slot="work-tote" data-alt="A still from the tote bag product video"><img src="https://quellcontent.com/assets/work/tote.jpg" alt="" width="720" height="1080" loading="lazy"><span class="card__play" data-keep aria-hidden="true"><span class="card__tri"></span></span></figure>
+          <span class="card__name">Tote bag</span>
+          <span class="card__kind">Product video</span>
         </a>
-        <a class="row" href="https://quellcontent.com/assets/work/coffee.mp4" aria-label="Watch the coffee product video">
-          <span class="row__main"><span class="row__name">Coffee</span><span class="row__kind">Product video</span></span>
-          <figure class="row__thumb" data-slot="work-coffee" data-alt="A still from the coffee product video"><img src="https://quellcontent.com/assets/work/coffee.jpg" alt="" width="720" height="1280" loading="lazy"></figure>
+        <a class="card" href="https://quellcontent.com/assets/work/coffee.mp4" aria-label="Watch the coffee product video">
+          <figure class="card__thumb" data-slot="work-coffee" data-alt="A still from the coffee product video"><img src="https://quellcontent.com/assets/work/coffee.jpg" alt="" width="720" height="1280" loading="lazy"><span class="card__play" data-keep aria-hidden="true"><span class="card__tri"></span></span></figure>
+          <span class="card__name">Coffee</span>
+          <span class="card__kind">Product video</span>
         </a>
-        <a class="row" href="https://quellcontent.com/assets/work/jewelry.mp4" aria-label="Watch the jewelry product video">
-          <span class="row__main"><span class="row__name">Jewelry</span><span class="row__kind">Product video</span></span>
-          <figure class="row__thumb" data-slot="work-jewelry" data-alt="A still from the jewelry product video"><img src="https://quellcontent.com/assets/work/jewelry.jpg" alt="" width="720" height="1280" loading="lazy"></figure>
+        <a class="card" href="https://quellcontent.com/assets/work/jewelry.mp4" aria-label="Watch the jewelry product video">
+          <figure class="card__thumb" data-slot="work-jewelry" data-alt="A still from the jewelry product video"><img src="https://quellcontent.com/assets/work/jewelry.jpg" alt="" width="720" height="1280" loading="lazy"><span class="card__play" data-keep aria-hidden="true"><span class="card__tri"></span></span></figure>
+          <span class="card__name">Jewelry</span>
+          <span class="card__kind">Product video</span>
         </a>
-        <a class="row" href="https://quellcontent.com/assets/work/detailing.mp4" aria-label="Watch the auto detailing product video">
-          <span class="row__main"><span class="row__name">Auto detailing</span><span class="row__kind">Product video</span></span>
-          <figure class="row__thumb" data-slot="work-detailing" data-alt="A still from the auto detailing product video"><img src="https://quellcontent.com/assets/work/detailing.jpg" alt="" width="720" height="1280" loading="lazy"></figure>
+        <a class="card" href="https://quellcontent.com/assets/work/detailing.mp4" aria-label="Watch the auto detailing product video">
+          <figure class="card__thumb" data-slot="work-detailing" data-alt="A still from the auto detailing product video"><img src="https://quellcontent.com/assets/work/detailing.jpg" alt="" width="720" height="1280" loading="lazy"><span class="card__play" data-keep aria-hidden="true"><span class="card__tri"></span></span></figure>
+          <span class="card__name">Auto detailing</span>
+          <span class="card__kind">Product video</span>
         </a>
-        <a class="row" href="https://quellcontent.com/assets/work/realestate.mp4" aria-label="Watch the real estate listing video">
-          <span class="row__main"><span class="row__name">Real estate</span><span class="row__kind">Listing video</span></span>
-          <figure class="row__thumb" data-slot="work-realestate" data-alt="A still from the real estate listing video"><img src="https://quellcontent.com/assets/work/realestate.jpg" alt="" width="720" height="1280" loading="lazy"></figure>
+        <a class="card" href="https://quellcontent.com/assets/work/realestate.mp4" aria-label="Watch the real estate listing video">
+          <figure class="card__thumb" data-slot="work-realestate" data-alt="A still from the real estate listing video"><img src="https://quellcontent.com/assets/work/realestate.jpg" alt="" width="720" height="1280" loading="lazy"><span class="card__play" data-keep aria-hidden="true"><span class="card__tri"></span></span></figure>
+          <span class="card__name">Real estate</span>
+          <span class="card__kind">Listing video</span>
         </a>
-        <a class="row" href="https://quellcontent.com/assets/work/stretch.mp4" aria-label="Watch the fitness studio promo video">
-          <span class="row__main"><span class="row__name">Fitness studio</span><span class="row__kind">Promo video</span></span>
-          <figure class="row__thumb" data-slot="work-stretch" data-alt="A still from the fitness studio promo video"><img src="https://quellcontent.com/assets/work/stretch.jpg" alt="" width="720" height="1280" loading="lazy"></figure>
+        <a class="card" href="https://quellcontent.com/assets/work/stretch.mp4" aria-label="Watch the fitness studio promo video">
+          <figure class="card__thumb" data-slot="work-stretch" data-alt="A still from the fitness studio promo video"><img src="https://quellcontent.com/assets/work/stretch.jpg" alt="" width="720" height="1280" loading="lazy"><span class="card__play" data-keep aria-hidden="true"><span class="card__tri"></span></span></figure>
+          <span class="card__name">Fitness studio</span>
+          <span class="card__kind">Promo video</span>
         </a>
-        <a class="row" href="https://quellcontent.com/assets/work/cookie.mp4" aria-label="Watch the bakery food video">
-          <span class="row__main"><span class="row__name">Bakery</span><span class="row__kind">Food video</span></span>
-          <figure class="row__thumb" data-slot="work-cookie" data-alt="A still from the bakery food video"><img src="https://quellcontent.com/assets/work/cookie.jpg" alt="" width="720" height="1280" loading="lazy"></figure>
+        <a class="card" href="https://quellcontent.com/assets/work/cookie.mp4" aria-label="Watch the bakery food video">
+          <figure class="card__thumb" data-slot="work-cookie" data-alt="A still from the bakery food video"><img src="https://quellcontent.com/assets/work/cookie.jpg" alt="" width="720" height="1280" loading="lazy"><span class="card__play" data-keep aria-hidden="true"><span class="card__tri"></span></span></figure>
+          <span class="card__name">Bakery</span>
+          <span class="card__kind">Food video</span>
         </a>
       </div>
       <p class="note">Pieces shown are sample work.</p>
@@ -252,7 +282,7 @@ twq('config','rj8gh');
   <section class="section" id="how">
     <div class="container">
       <div class="cols head-split">
-        <h2>Start to finished</h2>
+        <h2>How it works</h2>
         <p class="lead">A fixed price and a delivery date, in writing, before work starts.</p>
       </div>
       <ol class="steps">
@@ -272,22 +302,6 @@ twq('config','rj8gh');
     </div>
   </section>
 
-  <section class="band" id="pilot">
-    <div class="container">
-      <div class="cols offer">
-        <div class="offer__fig">
-          <p class="fig">$950 <span class="fig__unit">flat</span></p>
-        </div>
-        <div class="offer__body">
-          <h2>The Pilot Pack</h2>
-          <p class="lead">Three finished ads at one flat price, delivered in five business days.</p>
-          <div class="offer__actions">
-            <a class="btn btn--primary" href="mailto:quote@quellcontent.com?subject=Pilot%20Pack">Start with the Pilot Pack</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <section class="section" id="contact">
     <div class="container">
@@ -295,7 +309,25 @@ twq('config','rj8gh');
         <h2>Work with us</h2>
         <p class="lead">Want to grow? We’ll figure it out.</p>
       </div>
-      <p class="contact__mail"><a href="mailto:quote@quellcontent.com?subject=Quote%20request">quote@quellcontent.com</a></p>
+      <form class="quote-form" action="https://formsubmit.co/quote@quellcontent.com" method="POST">
+        <input type="hidden" name="_subject" value="Quote request — quellcontent.com">
+        <label>What do you sell?
+          <input type="text" name="what_you_sell" required>
+        </label>
+        <label>What do you need?
+          <textarea name="what_you_need" rows="5" required></textarea>
+        </label>
+        <label>Budget
+          <input type="text" name="budget">
+        </label>
+        <label>Your email
+          <input type="email" name="email" required>
+        </label>
+        <div class="quote-form__actions">
+          <button class="btn btn--primary" type="submit">Request a quote</button>
+        </div>
+      </form>
+      <p class="contact__alt">Prefer email? <a href="mailto:quote@quellcontent.com">quote@quellcontent.com</a></p>
       <p class="contact__x">Or DM on X, <a href="https://x.com/quellcontent">@quellcontent</a></p>
     </div>
   </section>
@@ -307,13 +339,19 @@ twq('config','rj8gh');
     <nav class="footer__links" aria-label="Footer">
       <a href="#work">Work</a>
       <a href="#services">Services</a>
-      <a href="#how">Start to finished</a>
+      <a href="#how">How it works</a>
       <a href="#pilot">Pilot Pack</a>
       <a href="#contact">Contact</a>
     </nav>
     <p class="footer__legal">© 2026 Quell Content</p>
   </div>
 </footer>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Sample video player">
+  <button class="lightbox__close" type="button" data-close aria-label="Close video">&times;</button>
+  <video class="lightbox__video" controls playsinline></video>
+  <p class="lightbox__title"></p>
+</div>
 
 <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
 document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
@@ -350,6 +388,42 @@ document.querySelectorAll('[data-loop]').forEach((el) => {
   new IntersectionObserver(([e]) => { s.seen = e.isIntersecting; sync(); }).observe(el);
   sync();
 });
+</script>
+<script>
+(() => {
+  const box = document.getElementById('lightbox');
+  const video = box.querySelector('.lightbox__video');
+  const title = box.querySelector('.lightbox__title');
+  const closeBtn = box.querySelector('[data-close]');
+  let lastFocus = null;
+  const open = (a) => {
+    lastFocus = a;
+    video.src = a.href;
+    const poster = a.querySelector('.card__thumb img');
+    if (poster) video.poster = poster.src;
+    const name = a.querySelector('.card__name');
+    title.textContent = name ? name.textContent : '';
+    box.hidden = false;
+    document.body.style.overflow = 'hidden';
+    closeBtn.focus();
+    video.play().catch(() => {});
+  };
+  const close = () => {
+    video.pause();
+    video.removeAttribute('src');
+    video.removeAttribute('poster');
+    video.load();
+    box.hidden = true;
+    document.body.style.overflow = '';
+    if (lastFocus) lastFocus.focus();
+  };
+  document.querySelectorAll('#work .card').forEach((a) => {
+    a.addEventListener('click', (e) => { e.preventDefault(); open(a); });
+  });
+  closeBtn.addEventListener('click', close);
+  box.addEventListener('click', (e) => { if (e.target === box) close(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !box.hidden) close(); });
+})();
 </script>
 </body>
 </html>

@@ -138,3 +138,37 @@ html:not(.js) .hero__pause { display: none; }
 .footer__links a { font-size: var(--text-sm); color: var(--color-ink-2); text-decoration: none; white-space: nowrap; }
 .footer__links a:hover { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent); }
 .footer__legal { margin-top: var(--space-xl); font-size: var(--text-sm); color: var(--color-muted); }
+
+/* Homepage fixes (Dec 5, 2026): slim sticky nav with the quote button, the Pilot Pack band
+ * directly under the hero, the samples as a thumbnail grid with an in-page player,
+ * sample captions at full reading contrast, and the quote form in the contact section */
+.nav { position: sticky; top: 0; z-index: var(--z-sticky-nav); }
+.nav__in { min-height: var(--space-2xl); }
+.brand img { height: 40px; }
+
+.hero + .band { margin-top: 0; }
+
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); margin-top: var(--space-2xl); }
+.card { display: block; text-decoration: none; }
+.card__thumb { position: relative; aspect-ratio: 4 / 5; margin: 0; overflow: hidden; }
+.card__play { position: absolute; left: var(--space-md); bottom: var(--space-md); z-index: 2; display: grid; place-items: center; width: 52px; height: 52px; background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule-2); transition: background-color var(--dur-short) var(--ease-out); }
+.card:hover .card__play, .card:focus-visible .card__play { background: var(--color-paper-3); }
+.card__tri { width: 15px; height: 18px; background: var(--color-ink); clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.card__name { display: block; margin-top: var(--space-md); font-family: var(--font-display); font-size: var(--text-title); font-weight: 500; letter-spacing: var(--tracking-display); }
+.card__kind { display: block; margin-top: var(--space-2xs); font-size: var(--text-sm); color: var(--color-ink-2); }
+#work .note { color: var(--color-ink-2); }
+@media (max-width: 60rem) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.lightbox { position: fixed; inset: 0; z-index: var(--z-modal); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-md); padding: var(--space-lg); background: color-mix(in oklab, var(--color-paper) 90%, transparent); }
+.lightbox__video { width: auto; height: auto; max-width: min(60rem, 94vw); max-height: 80svh; background: oklch(0% 0 0); }
+.lightbox__title { font-weight: 500; }
+.lightbox__close { position: absolute; top: var(--space-md); right: var(--space-md); width: 52px; height: 52px; display: grid; place-items: center; background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule-2); color: var(--color-ink); font-size: var(--text-xl); line-height: 1; cursor: pointer; }
+.lightbox__close:hover { background: var(--color-paper-3); }
+
+.quote-form { display: grid; gap: var(--space-lg); max-width: 44rem; margin-top: var(--space-2xl); }
+.quote-form label { display: grid; gap: var(--space-xs); font-weight: 500; }
+.quote-form input, .quote-form textarea { width: 100%; padding: var(--space-md); background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-rule-2); border-radius: 0; color: var(--color-ink); font-weight: 400; }
+.quote-form input:focus, .quote-form textarea:focus { outline: 2px solid var(--color-focus); outline-offset: 1px; border-color: transparent; }
+.quote-form textarea { resize: vertical; }
+.contact__alt { margin-top: var(--space-xl); color: var(--color-ink-2); }
+.contact__alt a:hover { text-decoration-color: var(--color-accent); }
