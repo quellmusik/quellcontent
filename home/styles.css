@@ -172,3 +172,25 @@ html:not(.js) .hero__pause { display: none; }
 .quote-form textarea { resize: vertical; }
 .contact__alt { margin-top: var(--space-xl); color: var(--color-ink-2); }
 .contact__alt a:hover { text-decoration-color: var(--color-accent); }
+
+/* Homepage rebuild (Dec 6, 2026): Pilot Pack definitions block, sample pack showcase, two-mode quote form */
+.form-set { display: contents; }
+.offer__includes { margin-top: var(--space-xl); }
+.offer__includes h3 { margin-bottom: var(--space-md); }
+.offer__includes ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-sm); }
+.offer__includes li { position: relative; padding-left: 1.25em; color: var(--color-ink-2); max-width: 52ch; }
+.offer__includes li::before { content: "—"; position: absolute; left: 0; color: var(--color-accent); }
+.pack-sample { margin-top: var(--space-3xl); border-top: var(--rule-hair) solid var(--color-rule-2); padding-top: var(--space-2xl); }
+.pack-sample__title { margin-bottom: var(--space-md); }
+.pack-sample__intro { color: var(--color-ink-2); max-width: 62ch; }
+.pack-sample__grid { list-style: none; margin: var(--space-xl) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap-columns); }
+.pack-sample__item { margin: 0; }
+.pack-sample__item img { width: 100%; box-shadow: var(--shadow-card); }
+.pack-sample__item figcaption { margin-top: var(--space-md); color: var(--color-ink-2); font-size: var(--text-sm); line-height: 1.5; }
+.pack-sample__item figcaption strong { color: var(--color-ink); font-weight: 600; }
+@media (max-width: 60rem) { .pack-sample__grid { grid-template-columns: 1fr; max-width: 26rem; } }
+.quote-form__head { margin-bottom: var(--space-xs); }
+.quote-form__optional { color: var(--color-muted); font-weight: 400; }
+.quote-form__actions { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-lg); }
+.quote-form__promise { color: var(--color-ink-2); }
+.quote-form__switch { color: var(--color-ink-2); }
