@@ -335,6 +335,11 @@ a{color:var(--cobalt);}
   text-decoration:underline;
   text-underline-offset:.22em;
 }
+.contact-book{
+  display:block;width:fit-content;margin:1.8rem auto 0;
+  font-size:1.15rem;font-weight:600;color:var(--cobalt);
+  text-decoration:underline;text-underline-offset:.22em;
+}
 .contact-name{margin-top:1.8rem;font-size:1.05rem;}
 .footer{
   display:flex;justify-content:space-between;align-items:center;
