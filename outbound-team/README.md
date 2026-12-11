@@ -22,6 +22,7 @@ You keep three jobs: **pick the market**, **approve every message**, **take the 
 | [01-team-map.md](./01-team-map.md) | Who owns what |
 | [02-workflow.md](./02-workflow.md) | End-to-end flow + your touchpoints |
 | [03-launch-plan.md](./03-launch-plan.md) | Days 1–7 |
+| [04-war-room.md](./04-war-room.md) | Real-time agent collaboration (live room + API) |
 | [bots/watcher.md](./bots/watcher.md) | Grok Bot · 7:00 AM weekdays |
 | [bots/researcher.md](./bots/researcher.md) | Claude |
 | [bots/writer.md](./bots/writer.md) | Claude |

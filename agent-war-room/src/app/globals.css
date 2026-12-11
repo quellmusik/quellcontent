@@ -1,0 +1,69 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Sora:wght@500;600;700&display=swap");
+
+:root {
+  --bg: #121510;
+  --bg-elev: #1a1f16;
+  --panel: #22291c;
+  --line: rgba(232, 224, 196, 0.12);
+  --text: #f3edd8;
+  --muted: #9aa58a;
+  --amber: #e8a54b;
+  --mint: #5ec8c0;
+  --rose: #d46b8a;
+  --sky: #8ab4f8;
+  --human: #f5f0e8;
+  --danger: #e07060;
+  --ok: #8fce6b;
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  --font-display: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --font-ui: "Sora", "Avenir Next", sans-serif;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  color: var(--text);
+  font-family: var(--font-ui);
+  background:
+    radial-gradient(1200px 700px at 10% -10%, rgba(232, 165, 75, 0.16), transparent 55%),
+    radial-gradient(900px 600px at 100% 0%, rgba(94, 200, 192, 0.12), transparent 50%),
+    linear-gradient(160deg, #0f130d 0%, #171c13 45%, #10140e 100%);
+  background-attachment: fixed;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.35;
+  background-image:
+    linear-gradient(rgba(243, 237, 216, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(243, 237, 216, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(circle at center, black 35%, transparent 85%);
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(232, 165, 75, 0.35);
+}
