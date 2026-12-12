@@ -39,7 +39,8 @@ twq('config','rj8gh');
     <a class="brand" href="#top" aria-label="Quell Content, home">
       <img src="https://quellcontent.com/assets/logo-a-lockup.png" alt="Quell Content" width="1920" height="1280">
     </a>
-    <nav class="nav__links" aria-label="Sections">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav class="nav__links" id="primary-nav" aria-label="Sections">
       <a href="#work">Work</a>
       <a href="#services">Services</a>
       <a href="#how">How it works</a>
@@ -51,7 +52,7 @@ twq('config','rj8gh');
 <main id="main">
   <section class="hero" id="top">
     <div class="hero__media" data-loop>
-      <video class="hero__video" width="1280" height="720" autoplay muted loop playsinline preload="auto" poster="https://quellcontent.com/assets/hero-showreel-poster.jpg" aria-label="The Quell Content showreel: UGC spots made for the feed">
+      <video class="hero__video" width="1280" height="720" muted loop playsinline preload="auto" poster="https://quellcontent.com/assets/hero-showreel-poster.jpg" aria-label="The Quell Content showreel: UGC spots made for the feed">
         <source src="https://quellcontent.com/assets/hero-showreel.mp4" type="video/mp4">
       </video>
       <div class="hero__scrim" aria-hidden="true"></div>
@@ -271,7 +272,7 @@ twq('config','rj8gh');
         </a>
       </div>
       <p class="note">Pieces shown are sample work.</p>
-      <p class="lead"><a href="/work/">See the full portfolio →</a></p>
+      <p class="lead"><a class="portfolio-link" href="/work/">See the full portfolio →</a></p>
     </div>
   </section>
 
@@ -350,6 +351,10 @@ twq('config','rj8gh');
       <noscript><p class="note">The Pilot Pack — three finished ads for one flat $950 — can also be requested by email at <a href="mailto:quote@quellcontent.com">quote@quellcontent.com</a>.</p></noscript>
       <form class="quote-form" id="quote-form" action="https://formsubmit.co/8cc1d2620f283afe5035e2fe62ccf24f" method="POST">
         <input type="hidden" name="_subject" id="form-subject" value="Quote request — quellcontent.com">
+        <div class="quote-form__tabs" role="group" aria-label="Choose what you're ordering">
+          <button class="quote-form__tab" type="button" data-offer="pilot" aria-pressed="false">Order Pilot Pack ($950)</button>
+          <button class="quote-form__tab" type="button" data-offer="generic" aria-pressed="true">Request custom quote</button>
+        </div>
         <h3 class="quote-form__head" id="form-head">Request a quote</h3>
         <div class="form-set" data-set="generic">
           <label>What do you sell? <span class="quote-form__req">(required)</span>
@@ -367,7 +372,7 @@ twq('config','rj8gh');
         </div>
         <div class="form-set" data-set="pilot" hidden>
           <input type="hidden" name="package" value="Pilot Pack — $950" disabled>
-          <label>Product link <span class="quote-form__req">(optional)</span>
+          <label>Product link <span class="quote-form__optional">(optional)</span>
             <input type="url" name="product_link" placeholder="https://your-store.com/product" disabled>
           </label>
           <label>Your email <span class="quote-form__req">(required)</span>
@@ -509,6 +514,7 @@ document.querySelectorAll('[data-loop]').forEach((el) => {
     head.textContent = pilot ? 'Request the $950 Pilot Pack' : 'Request a quote';
     subject.value = pilot ? 'Pilot Pack request — quellcontent.com' : 'Quote request — quellcontent.com';
     submit.textContent = pilot ? 'Request the Pilot Pack' : 'Request a quote';
+    document.querySelectorAll('.quote-form__tab').forEach((t) => t.setAttribute('aria-pressed', String((t.dataset.offer === 'pilot') === pilot)));
     switchLine.hidden = !pilot;
     form.dataset.mode = pilot ? 'pilot' : 'generic';
   };
@@ -516,6 +522,20 @@ document.querySelectorAll('[data-loop]').forEach((el) => {
     a.addEventListener('click', () => setMode(a.dataset.offer === 'pilot' ? 'pilot' : 'generic'));
   });
   if (new URLSearchParams(location.search).get('pack') === 'pilot') setMode('pilot');
+})();
+</script>
+<script>
+(() => {
+  const btn = document.querySelector('.nav-toggle');
+  const nav = document.getElementById('primary-nav');
+  if (!btn || !nav) return;
+  const close = () => { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); };
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', String(open));
+  });
+  nav.addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && nav.classList.contains('open')) { close(); btn.focus(); } });
 })();
 </script>
 </body>
