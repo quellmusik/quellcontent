@@ -1352,6 +1352,7 @@
           <h2 class="pilot__statement">You get three finished ads, each built<br>on a distinct concept, for a flat $950.</h2>
           <p class="pilot__intro">Use the ads to test creative or support a product launch.</p>
 
+          <figure style="margin:0 0 28px;max-width:360px"><video src="assets/chopbox.mp4" poster="assets/chopbox.jpg" controls playsinline preload="metadata" style="width:100%;border-radius:16px;display:block" aria-label="Sample finished ad: ChopBox Pro product in use"></video><figcaption style="margin-top:10px;opacity:.85">Sample finished ad — product in use, the kind of deliverable in the Pilot Pack. <a href="../work/">See more work</a></figcaption></figure>
           <!-- Price Card -->
           <div class="price-card" data-reveal>
             <h3 class="price-card__title">The Pilot Pack</h3>
@@ -1621,7 +1622,7 @@
             <button type="submit" class="btn-yellow closing__cta">Request the $950 Pilot Pack</button>
             <p class="request-form__status" id="request-status" role="status" aria-live="polite"></p>
           </form>
-          <p class="closing__email">Prefer email? <a href="mailto:hello@quellcontent.com?subject=Pilot%20Pack">hello@quellcontent.com</a><button type="button" class="copy-email" data-copy="hello@quellcontent.com">Copy</button></p>
+          <p class="closing__email">Prefer email? <a href="mailto:quote@quellcontent.com?subject=Pilot%20Pack">quote@quellcontent.com</a><button type="button" class="copy-email" data-copy="quote@quellcontent.com">Copy</button></p>
         </div>
       </div>
     </section>
@@ -1633,12 +1634,12 @@
       <div class="footer__top">
         <a href="https://quellcontent.com/" class="footer__wordmark">Quell Content</a>
         <div class="footer__contacts">
-          <a href="mailto:hello@quellcontent.com" class="footer__contact-link">
+          <a href="mailto:quote@quellcontent.com" class="footer__contact-link">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="3" y="5" width="18" height="14" rx="2"></rect>
               <polyline points="3 7 12 13 21 7"></polyline>
             </svg>
-            <span>Email us: hello@quellcontent.com</span>
+            <span>Email us: quote@quellcontent.com</span>
           </a>
           <a href="https://calendly.com/samwatts/20-minute-intro-call" class="footer__contact-link">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1766,16 +1767,17 @@
   <script>
     // X "Pilot Pack Lead" event — fires on successful form submit
     var rf=document.getElementById('request-form');
-    if(rf){rf.addEventListener('submit',function(e){e.preventDefault();
-      var st=document.getElementById('request-status');st.textContent='Sending…';
+    if(rf){var sending=false;rf.addEventListener('submit',function(e){e.preventDefault();if(sending)return;sending=true;
+      var st=document.getElementById('request-status');var btn=rf.querySelector('button[type=submit]');if(btn)btn.disabled=true;st.textContent='Sending…';
       fetch('https://formsubmit.co/ajax/8cc1d2620f283afe5035e2fe62ccf24f',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(rf)))})
-      .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
-      .then(function(){if(window.twq){twq('event','tw-rj8gh-rlgng',{});}rf.reset();st.textContent='Request received — we reply within one business day with confirmation and next steps.';})
-      .catch(function(){st.innerHTML='Something went wrong sending. Email us at <a href="mailto:hello@quellcontent.com?subject=Pilot%20Pack">hello@quellcontent.com</a> instead.';});
+      .then(function(r){return r.json().catch(function(){return{};}).then(function(j){var ok=r.ok&&(j.success===true||j.success==='true');if(!ok)throw new Error('rejected');return j;});})
+      .then(function(){try{if(window.twq){twq('event','tw-rj8gh-rlgng',{});}}catch(_){}rf.reset();st.textContent='Request received — we reply within one business day with confirmation and next steps.';})
+      .catch(function(){st.innerHTML='Something went wrong sending — your entries are still here. Try again, or email us at <a href="mailto:quote@quellcontent.com?subject=Pilot%20Pack">quote@quellcontent.com</a> instead.';})
+      .finally(function(){sending=false;if(btn)btn.disabled=false;});
     });}
     document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){
       var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},2000);};
-      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(b.dataset.copy).then(done).catch(done);}else{done();}
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(b.dataset.copy).then(done).catch(function(){b.textContent='Copy failed';setTimeout(function(){b.textContent='Copy';},2000);});}else{b.textContent='Copy failed';setTimeout(function(){b.textContent='Copy';},2000);}
     });});
     });
   </script>
