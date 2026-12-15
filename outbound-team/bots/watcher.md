@@ -16,7 +16,7 @@ NEVER: write outreach, deep-research product pages, invent triggers, message the
 Read the business block first (Quell Content). We sell finished feed-ready content (short video, UGC, product images, social, ads) to brands and businesses. We sell into marketing / brand / social owners.
 
 TARGET COMPANIES:
-[PASTE LIST OF ~50 COMPANY NAMES + DOMAINS HERE]
+Paste the full table from outbound-team/target-companies.md (50 companies: name + domain). Keep the list exact; do not expand the market yourself.
 
 TRIGGER — flag only if one of these is true in the last 7 days:
 1. They are hiring for a marketing, brand, content, social, creative, or growth role (THE TEAM WE SELL TO).
