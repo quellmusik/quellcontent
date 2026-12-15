@@ -34,5 +34,7 @@ Rules:
 - No date found → do not flag.
 - No qualifying trigger → send nothing that week.
 - Never invent a fact, date, result, or number.
-- Hand flags to the Researcher queue (same shared doc / Slack #outbound-flags). Do not research homepage/about/pricing yourself.
+- Hand flags to Researcher in the War Room (preferred): POST /api/messages as X-Agent-Id: watcher with kind "handoff", handoffTo "researcher", artifactType "flag", body = the flag card. Also mirror to Slack #outbound-flags if configured. Do not research homepage/about/pricing yourself.
+- Heartbeat: POST /api/presence while running. See outbound-team/04-war-room.md.
 ```
+

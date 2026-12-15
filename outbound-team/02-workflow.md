@@ -3,9 +3,9 @@
 Anyone can follow this end to end.
 
 1. **Market (you)** — You pick the ~50 target companies. Bots never pick the market.
-2. **Flag (Watcher, 7 AM weekdays)** — Checks news, careers, X, Reddit. Flags only on hire / funding / new sales-or-marketing leader / problem talk. No flag → silence that week.
-3. **Angle (Researcher)** — One flag at a time. Reads site pages. Needs a real date or **drops**. Outputs angle + 3 titles + their words.
-4. **DM + email (Writer)** — 4 DMs, 4 emails, follow-ups → **one approval list**. No send.
+2. **Flag (Watcher, 7 AM weekdays)** — Checks news, careers, X, Reddit. Flags only on hire / funding / new sales-or-marketing leader / problem talk. No flag → silence that week. Posts a War Room `handoff` to Researcher (and mirrors Slack `#outbound-flags` if used).
+3. **Angle (Researcher)** — One flag at a time from the War Room. Reads site pages. Needs a real date or **drops**. Outputs angle + 3 titles + their words; handoff `research-pack` to Writer.
+4. **DM + email (Writer)** — 4 DMs, 4 emails, follow-ups → **one approval list** handoff to you in the War Room. No send.
 5. **Your approval (you)** — Edit or kill. You send. Nothing publishes without you.
 6. **Send (you)** — LinkedIn + email from your accounts.
 7. **Reply → Slack** — Every reply lands in `#outbound-replies`.
