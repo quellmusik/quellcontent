@@ -214,3 +214,7 @@ html.js .quote-form__tabs { display: flex; }
 .founder__photo{margin:0;}
 .founder__photo img{width:100%;aspect-ratio:1/1;border-radius:12px;object-fit:cover;display:block;}
 @media (max-width:700px){.founder__cols{grid-template-columns:1fr;}.founder__photo{max-width:220px;}}
+
+.footer__social { display: flex; flex-wrap: wrap; gap: var(--space-lg); margin-top: var(--space-2xl); }
+.footer__social a { display: inline-flex; align-items: center; min-height: 44px; padding-block: 10px; font-size: var(--text-sm); color: var(--color-ink-2); text-decoration: none; white-space: nowrap; }
+.footer__social a:hover { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent); }
