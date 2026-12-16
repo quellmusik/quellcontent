@@ -18,7 +18,8 @@
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+/* Clip the rotated marquee at the viewport without changing its design. */
+html { scroll-behavior: smooth; overflow-x: clip; }
 
 body {
   margin: 0;
