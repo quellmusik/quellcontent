@@ -208,3 +208,9 @@ html.js .quote-form__tabs { display: flex; }
 .quote-form__tab { min-height: 44px; padding: 10px var(--space-md); border: var(--rule-hair) solid var(--color-rule-2); border-radius: var(--radius-pill); background: none; color: var(--color-ink-2); font: inherit; font-size: var(--text-sm); font-weight: 500; cursor: pointer; }
 .quote-form__tab[aria-pressed="true"] { background: var(--color-accent); border-color: transparent; color: var(--color-accent-ink); }
 .quote-form__tab:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
+/* Founder: approved portrait and introduction. */
+.founder__cols{display:grid;grid-template-columns:minmax(0,280px) 1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;}
+.founder__photo{margin:0;}
+.founder__photo img{width:100%;aspect-ratio:1/1;border-radius:12px;object-fit:cover;display:block;}
+@media (max-width:700px){.founder__cols{grid-template-columns:1fr;}.founder__photo{max-width:220px;}}
