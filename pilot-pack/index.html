@@ -1781,7 +1781,6 @@
       var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},2000);};
       if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(b.dataset.copy).then(done).catch(function(){b.textContent='Copy failed';setTimeout(function(){b.textContent='Copy';},2000);});}else{b.textContent='Copy failed';setTimeout(function(){b.textContent='Copy';},2000);}
     });});
-    });
   </script>
 </body>
 </html>
